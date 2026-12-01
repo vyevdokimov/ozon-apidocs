@@ -1,0 +1,6033 @@
+[
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-apikey/AccessAPI_RolesByToken.md",
+  "method": "POST",
+  "operation_id": "AccessAPI_RolesByToken",
+  "path": "/v1/roles",
+  "spec": "seller",
+  "tags": [
+   "APIkey"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-sellerinfo/SellerAPI_SellerInfo.md",
+  "method": "POST",
+  "operation_id": "SellerAPI_SellerInfo",
+  "path": "/v1/seller/info",
+  "spec": "seller",
+  "tags": [
+   "SellerInfo"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-sellerinfo/SellerAPI_SellerOzonLogisticsInfo.md",
+  "method": "POST",
+  "operation_id": "SellerAPI_SellerOzonLogisticsInfo",
+  "path": "/v1/seller/ozon-logistics/info",
+  "spec": "seller",
+  "tags": [
+   "SellerInfo"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-categoryapi/DescriptionCategoryAPI_GetTree.md",
+  "method": "POST",
+  "operation_id": "DescriptionCategoryAPI_GetTree",
+  "path": "/v1/description-category/tree",
+  "spec": "seller",
+  "tags": [
+   "CategoryAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-categoryapi/DescriptionCategoryAPI_GetAttributes.md",
+  "method": "POST",
+  "operation_id": "DescriptionCategoryAPI_GetAttributes",
+  "path": "/v1/description-category/attribute",
+  "spec": "seller",
+  "tags": [
+   "CategoryAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-categoryapi/DescriptionCategoryAPI_GetAttributeValues.md",
+  "method": "POST",
+  "operation_id": "DescriptionCategoryAPI_GetAttributeValues",
+  "path": "/v1/description-category/attribute/values",
+  "spec": "seller",
+  "tags": [
+   "CategoryAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-categoryapi/DescriptionCategoryAPI_SearchAttributeValues.md",
+  "method": "POST",
+  "operation_id": "DescriptionCategoryAPI_SearchAttributeValues",
+  "path": "/v1/description-category/attribute/values/search",
+  "spec": "seller",
+  "tags": [
+   "CategoryAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-categoryapi/ProductAPI_GetProductPlacementZoneInfo.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_GetProductPlacementZoneInfo",
+  "path": "/v1/product/placement-zone/info",
+  "spec": "seller",
+  "tags": [
+   "CategoryAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-productapi/ProductAPI_ImportProductsV3.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_ImportProductsV3",
+  "path": "/v3/product/import",
+  "spec": "seller",
+  "tags": [
+   "ProductAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-productapi/ProductAPI_GetImportProductsInfo.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_GetImportProductsInfo",
+  "path": "/v1/product/import/info",
+  "spec": "seller",
+  "tags": [
+   "ProductAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-productapi/ProductAPI_ImportProductsBySKU.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_ImportProductsBySKU",
+  "path": "/v1/product/import-by-sku",
+  "spec": "seller",
+  "tags": [
+   "ProductAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-productapi/ProductAPI_ProductUpdateAttributes.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_ProductUpdateAttributes",
+  "path": "/v1/product/attributes/update",
+  "spec": "seller",
+  "tags": [
+   "ProductAPI"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/seller-productapi/ProductAPI_ProductImportPictures.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_ProductImportPictures",
+  "path": "/v1/product/pictures/import",
+  "spec": "seller",
+  "tags": [
+   "ProductAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-productapi/ProductImportPicturesV2.md",
+  "method": "POST",
+  "operation_id": "ProductImportPicturesV2",
+  "path": "/v2/product/pictures/import",
+  "spec": "seller",
+  "tags": [
+   "ProductAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-productapi/ProductAPI_GetProductList.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_GetProductList",
+  "path": "/v3/product/list",
+  "spec": "seller",
+  "tags": [
+   "ProductAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-productapi/ProductAPI_GetProductRatingBySku.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_GetProductRatingBySku",
+  "path": "/v1/product/rating-by-sku",
+  "spec": "seller",
+  "tags": [
+   "ProductAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-productapi/ProductAPI_GetProductInfoList.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_GetProductInfoList",
+  "path": "/v3/product/info/list",
+  "spec": "seller",
+  "tags": [
+   "ProductAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-productapi/ProductAPI_GetProductAttributesV4.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_GetProductAttributesV4",
+  "path": "/v4/product/info/attributes",
+  "spec": "seller",
+  "tags": [
+   "ProductAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-productapi/ProductAPI_GetProductInfoDescription.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_GetProductInfoDescription",
+  "path": "/v1/product/info/description",
+  "spec": "seller",
+  "tags": [
+   "ProductAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-productapi/ProductAPI_GetUploadQuota.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_GetUploadQuota",
+  "path": "/v4/product/info/limit",
+  "spec": "seller",
+  "tags": [
+   "ProductAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-productapi/ProductAPI_ProductUpdateOfferID.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_ProductUpdateOfferID",
+  "path": "/v1/product/update/offer-id",
+  "spec": "seller",
+  "tags": [
+   "ProductAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-productapi/ProductAPI_ProductArchive.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_ProductArchive",
+  "path": "/v1/product/archive",
+  "spec": "seller",
+  "tags": [
+   "ProductAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-productapi/ProductAPI_ProductUnarchive.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_ProductUnarchive",
+  "path": "/v1/product/unarchive",
+  "spec": "seller",
+  "tags": [
+   "ProductAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-productapi/ProductAPI_DeleteProducts.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_DeleteProducts",
+  "path": "/v2/products/delete",
+  "spec": "seller",
+  "tags": [
+   "ProductAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-productapi/ProductAPI_GetProductInfoSubscription.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_GetProductInfoSubscription",
+  "path": "/v1/product/info/subscription",
+  "spec": "seller",
+  "tags": [
+   "ProductAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-productapi/ProductAPI_ProductGetRelatedSKU.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_ProductGetRelatedSKU",
+  "path": "/v1/product/related-sku/get",
+  "spec": "seller",
+  "tags": [
+   "ProductAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-productapi/ProductAPI_ProductInfoPicturesV2.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_ProductInfoPicturesV2",
+  "path": "/v2/product/pictures/info",
+  "spec": "seller",
+  "tags": [
+   "ProductAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-productapi/ProductAPI_ProductInfoWrongVolume.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_ProductInfoWrongVolume",
+  "path": "/v1/product/info/wrong-volume",
+  "spec": "seller",
+  "tags": [
+   "ProductAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-barcodeapi/add-barcode.md",
+  "method": "POST",
+  "operation_id": "add-barcode",
+  "path": "/v1/barcode/add",
+  "spec": "seller",
+  "tags": [
+   "BarcodeAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-barcodeapi/BarcodeDelete.md",
+  "method": "POST",
+  "operation_id": "BarcodeDelete",
+  "path": "/v1/barcode/delete",
+  "spec": "seller",
+  "tags": [
+   "BarcodeAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-barcodeapi/generate-barcode.md",
+  "method": "POST",
+  "operation_id": "generate-barcode",
+  "path": "/v1/barcode/generate",
+  "spec": "seller",
+  "tags": [
+   "BarcodeAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-prices-stocksapi/ProductAPI_ProductsStocksV2.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_ProductsStocksV2",
+  "path": "/v2/products/stocks",
+  "spec": "seller",
+  "tags": [
+   "Prices&StocksAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-prices-stocksapi/ProductAPI_GetProductInfoStocks.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_GetProductInfoStocks",
+  "path": "/v4/product/info/stocks",
+  "spec": "seller",
+  "tags": [
+   "Prices&StocksAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-prices-stocksapi/GetProductInfoStocksByWarehouseFbo.md",
+  "method": "POST",
+  "operation_id": "GetProductInfoStocksByWarehouseFbo",
+  "path": "/v1/product/info/stocks-by-warehouse/fbo",
+  "spec": "seller",
+  "tags": [
+   "Prices&StocksAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-prices-stocksapi/ProductInfoWarehouseStocks.md",
+  "method": "POST",
+  "operation_id": "ProductInfoWarehouseStocks",
+  "path": "/v1/product/info/warehouse/stocks",
+  "spec": "seller",
+  "tags": [
+   "Prices&StocksAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-prices-stocksapi/ProductAPI_ProductStocksByWarehouseFbs.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_ProductStocksByWarehouseFbs",
+  "path": "/v1/product/info/stocks-by-warehouse/fbs",
+  "spec": "seller",
+  "tags": [
+   "Prices&StocksAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-prices-stocksapi/ProductAPI_GetProductInfoStocksByWarehouseFbsV2.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_GetProductInfoStocksByWarehouseFbsV2",
+  "path": "/v2/product/info/stocks-by-warehouse/fbs",
+  "spec": "seller",
+  "tags": [
+   "Prices&StocksAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-prices-stocksapi/ProductAPI_ImportProductsPrices.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_ImportProductsPrices",
+  "path": "/v1/product/import/prices",
+  "spec": "seller",
+  "tags": [
+   "Prices&StocksAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-prices-stocksapi/ProductAPI_ActionTimerUpdate.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_ActionTimerUpdate",
+  "path": "/v1/product/action/timer/update",
+  "spec": "seller",
+  "tags": [
+   "Prices&StocksAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-prices-stocksapi/ProductAPI_ActionTimerStatus.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_ActionTimerStatus",
+  "path": "/v1/product/action/timer/status",
+  "spec": "seller",
+  "tags": [
+   "Prices&StocksAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-prices-stocksapi/ProductAPI_GetProductInfoPrices.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_GetProductInfoPrices",
+  "path": "/v5/product/info/prices",
+  "spec": "seller",
+  "tags": [
+   "Prices&StocksAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-prices-stocksapi/ProductAPI_GetProductInfoDiscounted.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_GetProductInfoDiscounted",
+  "path": "/v1/product/info/discounted",
+  "spec": "seller",
+  "tags": [
+   "Prices&StocksAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-prices-stocksapi/ProductAPI_ProductUpdateDiscount.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_ProductUpdateDiscount",
+  "path": "/v1/product/update/discount",
+  "spec": "seller",
+  "tags": [
+   "Prices&StocksAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-promos/Promos.md",
+  "method": "GET",
+  "operation_id": "Promos",
+  "path": "/v1/actions",
+  "spec": "seller",
+  "tags": [
+   "Promos"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/seller-promos/PromosCandidates.md",
+  "method": "POST",
+  "operation_id": "PromosCandidates",
+  "path": "/v1/actions/candidates",
+  "spec": "seller",
+  "tags": [
+   "Promos"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-promos/ActionsCandidates.md",
+  "method": "POST",
+  "operation_id": "ActionsCandidates",
+  "path": "/v2/actions/candidates",
+  "spec": "seller",
+  "tags": [
+   "Promos"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/seller-promos/PromosProducts.md",
+  "method": "POST",
+  "operation_id": "PromosProducts",
+  "path": "/v1/actions/products",
+  "spec": "seller",
+  "tags": [
+   "Promos"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-promos/ActionsProducts.md",
+  "method": "POST",
+  "operation_id": "ActionsProducts",
+  "path": "/v2/actions/products",
+  "spec": "seller",
+  "tags": [
+   "Promos"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/seller-promos/PromosProductsActivate.md",
+  "method": "POST",
+  "operation_id": "PromosProductsActivate",
+  "path": "/v1/actions/products/activate",
+  "spec": "seller",
+  "tags": [
+   "Promos"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-promos/ActionsProductsUpdate.md",
+  "method": "POST",
+  "operation_id": "ActionsProductsUpdate",
+  "path": "/v1/actions/products/update",
+  "spec": "seller",
+  "tags": [
+   "Promos"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/seller-promos/PromosProductsDeactivate.md",
+  "method": "POST",
+  "operation_id": "PromosProductsDeactivate",
+  "path": "/v1/actions/products/deactivate",
+  "spec": "seller",
+  "tags": [
+   "Promos"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-promos/ActionsProductsDeactivate.md",
+  "method": "POST",
+  "operation_id": "ActionsProductsDeactivate",
+  "path": "/v2/actions/products/deactivate",
+  "spec": "seller",
+  "tags": [
+   "Promos"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-promos/promos_task_list.md",
+  "method": "POST",
+  "operation_id": "promos_task_list",
+  "path": "/v1/actions/discounts-task/list",
+  "spec": "seller",
+  "tags": [
+   "Promos"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-promos/promos_task_approve.md",
+  "method": "POST",
+  "operation_id": "promos_task_approve",
+  "path": "/v1/actions/discounts-task/approve",
+  "spec": "seller",
+  "tags": [
+   "Promos"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-promos/promos_task_decline.md",
+  "method": "POST",
+  "operation_id": "promos_task_decline",
+  "path": "/v1/actions/discounts-task/decline",
+  "spec": "seller",
+  "tags": [
+   "Promos"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-promos/ActionsAutoAddProductsListV2.md",
+  "method": "POST",
+  "operation_id": "ActionsAutoAddProductsListV2",
+  "path": "/v2/actions/auto-add/products/list",
+  "spec": "seller",
+  "tags": [
+   "Promos"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-promos/ActionsAutoAddProductsCandidatesV2.md",
+  "method": "POST",
+  "operation_id": "ActionsAutoAddProductsCandidatesV2",
+  "path": "/v2/actions/auto-add/products/candidates",
+  "spec": "seller",
+  "tags": [
+   "Promos"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-promos/ActionsAutoAddProductsDeleteV2.md",
+  "method": "POST",
+  "operation_id": "ActionsAutoAddProductsDeleteV2",
+  "path": "/v2/actions/auto-add/products/delete",
+  "spec": "seller",
+  "tags": [
+   "Promos"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-promos/ActionsAutoAddProductsUpdateV2.md",
+  "method": "POST",
+  "operation_id": "ActionsAutoAddProductsUpdateV2",
+  "path": "/v2/actions/auto-add/products/update",
+  "spec": "seller",
+  "tags": [
+   "Promos"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-pricingstrategyapi/pricing_competitors.md",
+  "method": "POST",
+  "operation_id": "pricing_competitors",
+  "path": "/v1/pricing-strategy/competitors/list",
+  "spec": "seller",
+  "tags": [
+   "PricingStrategyAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-pricingstrategyapi/pricing_list.md",
+  "method": "POST",
+  "operation_id": "pricing_list",
+  "path": "/v1/pricing-strategy/list",
+  "spec": "seller",
+  "tags": [
+   "PricingStrategyAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-pricingstrategyapi/pricing_create.md",
+  "method": "POST",
+  "operation_id": "pricing_create",
+  "path": "/v1/pricing-strategy/create",
+  "spec": "seller",
+  "tags": [
+   "PricingStrategyAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-pricingstrategyapi/pricing_info.md",
+  "method": "POST",
+  "operation_id": "pricing_info",
+  "path": "/v1/pricing-strategy/info",
+  "spec": "seller",
+  "tags": [
+   "PricingStrategyAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-pricingstrategyapi/pricing_update.md",
+  "method": "POST",
+  "operation_id": "pricing_update",
+  "path": "/v1/pricing-strategy/update",
+  "spec": "seller",
+  "tags": [
+   "PricingStrategyAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-pricingstrategyapi/pricing_items-add.md",
+  "method": "POST",
+  "operation_id": "pricing_items-add",
+  "path": "/v1/pricing-strategy/products/add",
+  "spec": "seller",
+  "tags": [
+   "PricingStrategyAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-pricingstrategyapi/pricing_ids.md",
+  "method": "POST",
+  "operation_id": "pricing_ids",
+  "path": "/v1/pricing-strategy/strategy-ids-by-product-ids",
+  "spec": "seller",
+  "tags": [
+   "PricingStrategyAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-pricingstrategyapi/pricing_items-list.md",
+  "method": "POST",
+  "operation_id": "pricing_items-list",
+  "path": "/v1/pricing-strategy/products/list",
+  "spec": "seller",
+  "tags": [
+   "PricingStrategyAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-pricingstrategyapi/pricing_items-info.md",
+  "method": "POST",
+  "operation_id": "pricing_items-info",
+  "path": "/v1/pricing-strategy/product/info",
+  "spec": "seller",
+  "tags": [
+   "PricingStrategyAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-pricingstrategyapi/pricing_items-delete.md",
+  "method": "POST",
+  "operation_id": "pricing_items-delete",
+  "path": "/v1/pricing-strategy/products/delete",
+  "spec": "seller",
+  "tags": [
+   "PricingStrategyAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-pricingstrategyapi/pricing_status.md",
+  "method": "POST",
+  "operation_id": "pricing_status",
+  "path": "/v1/pricing-strategy/status",
+  "spec": "seller",
+  "tags": [
+   "PricingStrategyAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-pricingstrategyapi/pricing_delete.md",
+  "method": "POST",
+  "operation_id": "pricing_delete",
+  "path": "/v1/pricing-strategy/delete",
+  "spec": "seller",
+  "tags": [
+   "PricingStrategyAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-pass/PassList.md",
+  "method": "POST",
+  "operation_id": "PassList",
+  "path": "/v1/pass/list",
+  "spec": "seller",
+  "tags": [
+   "Pass"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-pass/carriagePassCreate.md",
+  "method": "POST",
+  "operation_id": "carriagePassCreate",
+  "path": "/v1/carriage/pass/create",
+  "spec": "seller",
+  "tags": [
+   "Pass"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-pass/carriagePassUpdate.md",
+  "method": "POST",
+  "operation_id": "carriagePassUpdate",
+  "path": "/v1/carriage/pass/update",
+  "spec": "seller",
+  "tags": [
+   "Pass"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-pass/carriagePassDelete.md",
+  "method": "POST",
+  "operation_id": "carriagePassDelete",
+  "path": "/v1/carriage/pass/delete",
+  "spec": "seller",
+  "tags": [
+   "Pass"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-pass/returnPassCreate.md",
+  "method": "POST",
+  "operation_id": "returnPassCreate",
+  "path": "/v1/return/pass/create",
+  "spec": "seller",
+  "tags": [
+   "Pass"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-pass/returnPassUpdate.md",
+  "method": "POST",
+  "operation_id": "returnPassUpdate",
+  "path": "/v1/return/pass/update",
+  "spec": "seller",
+  "tags": [
+   "Pass"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-pass/returnPassDelete.md",
+  "method": "POST",
+  "operation_id": "returnPassDelete",
+  "path": "/v1/return/pass/delete",
+  "spec": "seller",
+  "tags": [
+   "Pass"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-brandapi/BrandAPI_BrandCompanyCertificationList.md",
+  "method": "POST",
+  "operation_id": "BrandAPI_BrandCompanyCertificationList",
+  "path": "/v1/brand/company-certification/list",
+  "spec": "seller",
+  "tags": [
+   "BrandAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-certificationapi/ProductAPI_ProductCertificateAccordanceTypes.md",
+  "method": "GET",
+  "operation_id": "ProductAPI_ProductCertificateAccordanceTypes",
+  "path": "/v1/product/certificate/accordance-types",
+  "spec": "seller",
+  "tags": [
+   "CertificationAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-certificationapi/CertificateAccordanceTypes.md",
+  "method": "GET",
+  "operation_id": "CertificateAccordanceTypes",
+  "path": "/v2/product/certificate/accordance-types/list",
+  "spec": "seller",
+  "tags": [
+   "CertificationAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-certificationapi/ProductAPI_ProductCertificateTypes.md",
+  "method": "GET",
+  "operation_id": "ProductAPI_ProductCertificateTypes",
+  "path": "/v1/product/certificate/types",
+  "spec": "seller",
+  "tags": [
+   "CertificationAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-certificationapi/ProductAPI_ProductCertificationList.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_ProductCertificationList",
+  "path": "/v2/product/certification/list",
+  "spec": "seller",
+  "tags": [
+   "CertificationAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-certificationapi/ProductAPI_V1ProductCertificationList.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_V1ProductCertificationList",
+  "path": "/v1/product/certification/list",
+  "spec": "seller",
+  "tags": [
+   "CertificationAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-certificationapi/ProductCertificateOptions.md",
+  "method": "POST",
+  "operation_id": "ProductCertificateOptions",
+  "path": "/v2/product/certification/options",
+  "spec": "seller",
+  "tags": [
+   "CertificationAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-certificationapi/ProductCertificateParams.md",
+  "method": "POST",
+  "operation_id": "ProductCertificateParams",
+  "path": "/v2/product/certification/params",
+  "spec": "seller",
+  "tags": [
+   "CertificationAPI"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/seller-certificationapi/ProductAPI_ProductCertificateCreate.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_ProductCertificateCreate",
+  "path": "/v1/product/certificate/create",
+  "spec": "seller",
+  "tags": [
+   "CertificationAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-certificationapi/ProductCertificateCreate.md",
+  "method": "POST",
+  "operation_id": "ProductCertificateCreate",
+  "path": "/v2/product/certificate/create",
+  "spec": "seller",
+  "tags": [
+   "CertificationAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-certificationapi/ProductAPI_ProductCertificateBind.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_ProductCertificateBind",
+  "path": "/v1/product/certificate/bind",
+  "spec": "seller",
+  "tags": [
+   "CertificationAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-certificationapi/CertificateDelete.md",
+  "method": "POST",
+  "operation_id": "CertificateDelete",
+  "path": "/v1/product/certificate/delete",
+  "spec": "seller",
+  "tags": [
+   "CertificationAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-certificationapi/CertificateInfo.md",
+  "method": "POST",
+  "operation_id": "CertificateInfo",
+  "path": "/v1/product/certificate/info",
+  "spec": "seller",
+  "tags": [
+   "CertificationAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-certificationapi/CertificateList.md",
+  "method": "POST",
+  "operation_id": "CertificateList",
+  "path": "/v1/product/certificate/list",
+  "spec": "seller",
+  "tags": [
+   "CertificationAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-certificationapi/ProductStatusList.md",
+  "method": "POST",
+  "operation_id": "ProductStatusList",
+  "path": "/v1/product/certificate/product_status/list",
+  "spec": "seller",
+  "tags": [
+   "CertificationAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-certificationapi/ProductCertificateProductsListV2.md",
+  "method": "POST",
+  "operation_id": "ProductCertificateProductsListV2",
+  "path": "/v2/product/certificate/products/list",
+  "spec": "seller",
+  "tags": [
+   "CertificationAPI"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/seller-certificationapi/CertificateProductsList.md",
+  "method": "POST",
+  "operation_id": "CertificateProductsList",
+  "path": "/v1/product/certificate/products/list",
+  "spec": "seller",
+  "tags": [
+   "CertificationAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-certificationapi/CertificateUnbind.md",
+  "method": "POST",
+  "operation_id": "CertificateUnbind",
+  "path": "/v1/product/certificate/unbind",
+  "spec": "seller",
+  "tags": [
+   "CertificationAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-certificationapi/RejectionReasonsList.md",
+  "method": "POST",
+  "operation_id": "RejectionReasonsList",
+  "path": "/v1/product/certificate/rejection_reasons/list",
+  "spec": "seller",
+  "tags": [
+   "CertificationAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-certificationapi/CertificateStatusList.md",
+  "method": "POST",
+  "operation_id": "CertificateStatusList",
+  "path": "/v1/product/certificate/status/list",
+  "spec": "seller",
+  "tags": [
+   "CertificationAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-warehouseapi/WarehouseAPI_WarehouseList.md",
+  "method": "POST",
+  "operation_id": "WarehouseAPI_WarehouseList",
+  "path": "/v1/warehouse/list",
+  "spec": "seller",
+  "tags": [
+   "WarehouseAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-warehouseapi/WarehouseAPI_DeliveryMethodList.md",
+  "method": "POST",
+  "operation_id": "WarehouseAPI_DeliveryMethodList",
+  "path": "/v1/delivery-method/list",
+  "spec": "seller",
+  "tags": [
+   "WarehouseAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-warehouseapi/WarehouseAPI_DeliveryMethodListV2.md",
+  "method": "POST",
+  "operation_id": "WarehouseAPI_DeliveryMethodListV2",
+  "path": "/v2/delivery-method/list",
+  "spec": "seller",
+  "tags": [
+   "WarehouseAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-warehouseapi/GetDeliveryMethodReturnSettingsV1.md",
+  "method": "POST",
+  "operation_id": "GetDeliveryMethodReturnSettingsV1",
+  "path": "/v1/delivery-method/return/settings/get",
+  "spec": "seller",
+  "tags": [
+   "WarehouseAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-warehouseapi/WarehouseListV2.md",
+  "method": "POST",
+  "operation_id": "WarehouseListV2",
+  "path": "/v2/warehouse/list",
+  "spec": "seller",
+  "tags": [
+   "WarehouseAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-warehouseapi/GetWarehouseFBSOperationStatus.md",
+  "method": "POST",
+  "operation_id": "GetWarehouseFBSOperationStatus",
+  "path": "/v1/warehouse/operation/status",
+  "spec": "seller",
+  "tags": [
+   "WarehouseAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-warehouseapi/ArchiveWarehouseFBS.md",
+  "method": "POST",
+  "operation_id": "ArchiveWarehouseFBS",
+  "path": "/v1/warehouse/archive",
+  "spec": "seller",
+  "tags": [
+   "WarehouseAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-warehouseapi/UnarchiveWarehouseFBS.md",
+  "method": "POST",
+  "operation_id": "UnarchiveWarehouseFBS",
+  "path": "/v1/warehouse/unarchive",
+  "spec": "seller",
+  "tags": [
+   "WarehouseAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-warehouseapi/WarehouseInvalidProductsGet.md",
+  "method": "POST",
+  "operation_id": "WarehouseInvalidProductsGet",
+  "path": "/v1/warehouse/invalid-products/get",
+  "spec": "seller",
+  "tags": [
+   "WarehouseAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-warehouseapi/WarehouseWithInvalidProducts.md",
+  "method": "POST",
+  "operation_id": "WarehouseWithInvalidProducts",
+  "path": "/v1/warehouse/warehouses-with-invalid-products",
+  "spec": "seller",
+  "tags": [
+   "WarehouseAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbowarehouse/WarehouseOZONList.md",
+  "method": "POST",
+  "operation_id": "WarehouseOZONList",
+  "path": "/v1/warehouse/ozon/list",
+  "spec": "seller",
+  "tags": [
+   "FBOWarehouse"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-polygonapi/PolygonAPI_CreatePolygon.md",
+  "method": "POST",
+  "operation_id": "PolygonAPI_CreatePolygon",
+  "path": "/v1/polygon/create",
+  "spec": "seller",
+  "tags": [
+   "PolygonAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-polygonapi/PolygonAPI_BindPolygon.md",
+  "method": "POST",
+  "operation_id": "PolygonAPI_BindPolygon",
+  "path": "/v1/polygon/bind",
+  "spec": "seller",
+  "tags": [
+   "PolygonAPI"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/seller-fbo/PostingAPI_GetFboPostingList.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_GetFboPostingList",
+  "path": "/v2/posting/fbo/list",
+  "spec": "seller",
+  "tags": [
+   "FBO"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbo/PostingFboList.md",
+  "method": "POST",
+  "operation_id": "PostingFboList",
+  "path": "/v3/posting/fbo/list",
+  "spec": "seller",
+  "tags": [
+   "FBO"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbo/PostingAPI_GetFboPosting.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_GetFboPosting",
+  "path": "/v2/posting/fbo/get",
+  "spec": "seller",
+  "tags": [
+   "FBO"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbo/PostingAPI_GetPostingFboCancelReasonList.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_GetPostingFboCancelReasonList",
+  "path": "/v1/posting/fbo/cancel-reason/list",
+  "spec": "seller",
+  "tags": [
+   "FBO"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbo/SupplyOrderAPI_SupplyOrderStatusCounter.md",
+  "method": "POST",
+  "operation_id": "SupplyOrderAPI_SupplyOrderStatusCounter",
+  "path": "/v1/supply-order/status/counter",
+  "spec": "seller",
+  "tags": [
+   "FBO"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbo/SupplyOrderBundle.md",
+  "method": "POST",
+  "operation_id": "SupplyOrderBundle",
+  "path": "/v1/supply-order/bundle",
+  "spec": "seller",
+  "tags": [
+   "FBO"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbo/SupplyOrderList.md",
+  "method": "POST",
+  "operation_id": "SupplyOrderList",
+  "path": "/v3/supply-order/list",
+  "spec": "seller",
+  "tags": [
+   "FBO"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbo/SupplyOrderGet.md",
+  "method": "POST",
+  "operation_id": "SupplyOrderGet",
+  "path": "/v3/supply-order/get",
+  "spec": "seller",
+  "tags": [
+   "FBO"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbo/SupplyOrderAPI_GetSupplyOrderTimeslots.md",
+  "method": "POST",
+  "operation_id": "SupplyOrderAPI_GetSupplyOrderTimeslots",
+  "path": "/v1/supply-order/timeslot/get",
+  "spec": "seller",
+  "tags": [
+   "FBO"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbo/SupplyOrderTimeslotList.md",
+  "method": "POST",
+  "operation_id": "SupplyOrderTimeslotList",
+  "path": "/v2/supply-order/timeslot/list",
+  "spec": "seller",
+  "tags": [
+   "FBO"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbo/SupplyOrderAPI_UpdateSupplyOrderTimeslot.md",
+  "method": "POST",
+  "operation_id": "SupplyOrderAPI_UpdateSupplyOrderTimeslot",
+  "path": "/v1/supply-order/timeslot/update",
+  "spec": "seller",
+  "tags": [
+   "FBO"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbo/SupplyOrderAPI_GetSupplyOrderTimeslotStatus.md",
+  "method": "POST",
+  "operation_id": "SupplyOrderAPI_GetSupplyOrderTimeslotStatus",
+  "path": "/v1/supply-order/timeslot/status",
+  "spec": "seller",
+  "tags": [
+   "FBO"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbo/SupplyOrderAPI_SupplyOrderPassCreate.md",
+  "method": "POST",
+  "operation_id": "SupplyOrderAPI_SupplyOrderPassCreate",
+  "path": "/v1/supply-order/pass/create",
+  "spec": "seller",
+  "tags": [
+   "FBO"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbo/SupplyOrderAPI_SupplyOrderPassStatus.md",
+  "method": "POST",
+  "operation_id": "SupplyOrderAPI_SupplyOrderPassStatus",
+  "path": "/v1/supply-order/pass/status",
+  "spec": "seller",
+  "tags": [
+   "FBO"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbo/SupplyOrderAPI_SupplyOrderDetails.md",
+  "method": "POST",
+  "operation_id": "SupplyOrderAPI_SupplyOrderDetails",
+  "path": "/v1/supply-order/details",
+  "spec": "seller",
+  "tags": [
+   "FBO"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbo/SupplierAPI_SupplierAvailableWarehouses.md",
+  "method": "GET",
+  "operation_id": "SupplierAPI_SupplierAvailableWarehouses",
+  "path": "/v1/supplier/available_warehouses",
+  "spec": "seller",
+  "tags": [
+   "FBO"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbosupplyrequest/SupplyDraftAPI_DraftClusterList.md",
+  "method": "POST",
+  "operation_id": "SupplyDraftAPI_DraftClusterList",
+  "path": "/v1/cluster/list",
+  "spec": "seller",
+  "tags": [
+   "FboSupplyRequest"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbosupplyrequest/DraftClusterList.md",
+  "method": "POST",
+  "operation_id": "DraftClusterList",
+  "path": "/v2/cluster/list",
+  "spec": "seller",
+  "tags": [
+   "FboSupplyRequest"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbosupplyrequest/SupplyDraftAPI_DraftGetWarehouseFboList.md",
+  "method": "POST",
+  "operation_id": "SupplyDraftAPI_DraftGetWarehouseFboList",
+  "path": "/v1/warehouse/fbo/list",
+  "spec": "seller",
+  "tags": [
+   "FboSupplyRequest"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbosupplyrequest/DraftCrossdockCreate.md",
+  "method": "POST",
+  "operation_id": "DraftCrossdockCreate",
+  "path": "/v1/draft/crossdock/create",
+  "spec": "seller",
+  "tags": [
+   "FboSupplyRequest"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbosupplyrequest/DraftDirectCreate.md",
+  "method": "POST",
+  "operation_id": "DraftDirectCreate",
+  "path": "/v1/draft/direct/create",
+  "spec": "seller",
+  "tags": [
+   "FboSupplyRequest"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbosupplyrequest/DraftMultiClusterCreate.md",
+  "method": "POST",
+  "operation_id": "DraftMultiClusterCreate",
+  "path": "/v1/draft/multi-cluster/create",
+  "spec": "seller",
+  "tags": [
+   "FboSupplyRequest"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbosupplyrequest/DraftCreateInfo.md",
+  "method": "POST",
+  "operation_id": "DraftCreateInfo",
+  "path": "/v2/draft/create/info",
+  "spec": "seller",
+  "tags": [
+   "FboSupplyRequest"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbosupplyrequest/DraftTimeslotInfo.md",
+  "method": "POST",
+  "operation_id": "DraftTimeslotInfo",
+  "path": "/v2/draft/timeslot/info",
+  "spec": "seller",
+  "tags": [
+   "FboSupplyRequest"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbosupplyrequest/CargoesAPI_CargoesCreate.md",
+  "method": "POST",
+  "operation_id": "CargoesAPI_CargoesCreate",
+  "path": "/v1/cargoes/create",
+  "spec": "seller",
+  "tags": [
+   "FboSupplyRequest"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbosupplyrequest/CargoesCreateInfoV2.md",
+  "method": "POST",
+  "operation_id": "CargoesCreateInfoV2",
+  "path": "/v2/cargoes/create/info",
+  "spec": "seller",
+  "tags": [
+   "FboSupplyRequest"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbosupplyrequest/CargoesGet.md",
+  "method": "POST",
+  "operation_id": "CargoesGet",
+  "path": "/v1/cargoes/get",
+  "spec": "seller",
+  "tags": [
+   "FboSupplyRequest"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbosupplyrequest/CargoesGetV2.md",
+  "method": "POST",
+  "operation_id": "CargoesGetV2",
+  "path": "/v2/cargoes/get",
+  "spec": "seller",
+  "tags": [
+   "FboSupplyRequest"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbosupplyrequest/CargoesAPI_CargoesDelete.md",
+  "method": "POST",
+  "operation_id": "CargoesAPI_CargoesDelete",
+  "path": "/v1/cargoes/delete",
+  "spec": "seller",
+  "tags": [
+   "FboSupplyRequest"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbosupplyrequest/CargoesDeleteV2.md",
+  "method": "POST",
+  "operation_id": "CargoesDeleteV2",
+  "path": "/v2/cargoes/delete",
+  "spec": "seller",
+  "tags": [
+   "FboSupplyRequest"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbosupplyrequest/CargoesAPI_CargoesDeleteStatus.md",
+  "method": "POST",
+  "operation_id": "CargoesAPI_CargoesDeleteStatus",
+  "path": "/v1/cargoes/delete/status",
+  "spec": "seller",
+  "tags": [
+   "FboSupplyRequest"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbosupplyrequest/CargoesDeleteStatusV2.md",
+  "method": "POST",
+  "operation_id": "CargoesDeleteStatusV2",
+  "path": "/v2/cargoes/delete/status",
+  "spec": "seller",
+  "tags": [
+   "FboSupplyRequest"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbosupplyrequest/CargoesAPI_CargoesRulesGet.md",
+  "method": "POST",
+  "operation_id": "CargoesAPI_CargoesRulesGet",
+  "path": "/v1/cargoes/rules/get",
+  "spec": "seller",
+  "tags": [
+   "FboSupplyRequest"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbosupplyrequest/CargoesAPI_CargoesLabelCreate.md",
+  "method": "POST",
+  "operation_id": "CargoesAPI_CargoesLabelCreate",
+  "path": "/v1/cargoes-label/create",
+  "spec": "seller",
+  "tags": [
+   "FboSupplyRequest"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbosupplyrequest/CargoesAPI_CargoesLabelGet.md",
+  "method": "POST",
+  "operation_id": "CargoesAPI_CargoesLabelGet",
+  "path": "/v1/cargoes-label/get",
+  "spec": "seller",
+  "tags": [
+   "FboSupplyRequest"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbosupplyrequest/SupplyOrderAPI_SupplyOrderCancel.md",
+  "method": "POST",
+  "operation_id": "SupplyOrderAPI_SupplyOrderCancel",
+  "path": "/v1/supply-order/cancel",
+  "spec": "seller",
+  "tags": [
+   "FboSupplyRequest"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbosupplyrequest/SupplyOrderAPI_SupplyOrderCancelStatus.md",
+  "method": "POST",
+  "operation_id": "SupplyOrderAPI_SupplyOrderCancelStatus",
+  "path": "/v1/supply-order/cancel/status",
+  "spec": "seller",
+  "tags": [
+   "FboSupplyRequest"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbosupplyrequest/SupplyOrderAPI_SupplyOrderContentUpdate.md",
+  "method": "POST",
+  "operation_id": "SupplyOrderAPI_SupplyOrderContentUpdate",
+  "path": "/v1/supply-order/content/update",
+  "spec": "seller",
+  "tags": [
+   "FboSupplyRequest"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbosupplyrequest/SupplyOrderAPI_SupplyOrderContentUpdateStatus.md",
+  "method": "POST",
+  "operation_id": "SupplyOrderAPI_SupplyOrderContentUpdateStatus",
+  "path": "/v1/supply-order/content/update/status",
+  "spec": "seller",
+  "tags": [
+   "FboSupplyRequest"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbosupplyrequest/SupplyOrderContentUpdateValidation.md",
+  "method": "POST",
+  "operation_id": "SupplyOrderContentUpdateValidation",
+  "path": "/v1/supply-order/content/update/validation",
+  "spec": "seller",
+  "tags": [
+   "FboSupplyRequest"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbosupplyrequest/DraftSupplyCreate.md",
+  "method": "POST",
+  "operation_id": "DraftSupplyCreate",
+  "path": "/v2/draft/supply/create",
+  "spec": "seller",
+  "tags": [
+   "FboSupplyRequest"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbosupplyrequest/DraftSupplyCreateStatus.md",
+  "method": "POST",
+  "operation_id": "DraftSupplyCreateStatus",
+  "path": "/v2/draft/supply/create/status",
+  "spec": "seller",
+  "tags": [
+   "FboSupplyRequest"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbosupplyrequest/WarehouseFboSellerList.md",
+  "method": "POST",
+  "operation_id": "WarehouseFboSellerList",
+  "path": "/v1/warehouse/fbo/seller/list",
+  "spec": "seller",
+  "tags": [
+   "FboSupplyRequest"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbotransport/CargoesTransportActivate.md",
+  "method": "POST",
+  "operation_id": "CargoesTransportActivate",
+  "path": "/v1/cargoes/transport/activate",
+  "spec": "seller",
+  "tags": [
+   "FBOTransport"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbotransport/CargoesTransportActivateStatus.md",
+  "method": "POST",
+  "operation_id": "CargoesTransportActivateStatus",
+  "path": "/v1/cargoes/transport/activate/status",
+  "spec": "seller",
+  "tags": [
+   "FBOTransport"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbotransport/CargoesTransportCreate.md",
+  "method": "POST",
+  "operation_id": "CargoesTransportCreate",
+  "path": "/v1/cargoes/transport/create",
+  "spec": "seller",
+  "tags": [
+   "FBOTransport"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbotransport/CargoesTransportCreateStatus.md",
+  "method": "POST",
+  "operation_id": "CargoesTransportCreateStatus",
+  "path": "/v1/cargoes/transport/create/status",
+  "spec": "seller",
+  "tags": [
+   "FBOTransport"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbotransport/CargoesTransportBind.md",
+  "method": "POST",
+  "operation_id": "CargoesTransportBind",
+  "path": "/v1/cargoes/transport/bind",
+  "spec": "seller",
+  "tags": [
+   "FBOTransport"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbotransport/CargoesTransportBindStatus.md",
+  "method": "POST",
+  "operation_id": "CargoesTransportBindStatus",
+  "path": "/v1/cargoes/transport/bind/status",
+  "spec": "seller",
+  "tags": [
+   "FBOTransport"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbotransport/CargoesSuppliesGet.md",
+  "method": "POST",
+  "operation_id": "CargoesSuppliesGet",
+  "path": "/v1/cargoes/supplies/get",
+  "spec": "seller",
+  "tags": [
+   "FBOTransport"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbotransport/CargoesLabelTransportByOrderCreate.md",
+  "method": "POST",
+  "operation_id": "CargoesLabelTransportByOrderCreate",
+  "path": "/v1/cargoes/label/transport-by-order/create",
+  "spec": "seller",
+  "tags": [
+   "FBOTransport"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbotransport/CargoesLabelTransportByOrderStatus.md",
+  "method": "POST",
+  "operation_id": "CargoesLabelTransportByOrderStatus",
+  "path": "/v1/cargoes/label/transport-by-order/status",
+  "spec": "seller",
+  "tags": [
+   "FBOTransport"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbotransport/CargoesLabelTransportCreate.md",
+  "method": "POST",
+  "operation_id": "CargoesLabelTransportCreate",
+  "path": "/v1/cargoes/label/transport/create",
+  "spec": "seller",
+  "tags": [
+   "FBOTransport"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbotransport/CargoesLabelTransportStatus.md",
+  "method": "POST",
+  "operation_id": "CargoesLabelTransportStatus",
+  "path": "/v1/cargoes/label/transport/status",
+  "spec": "seller",
+  "tags": [
+   "FBOTransport"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbs-rfbsmarks/PostingAPI_ShipFbsPostingV4.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_ShipFbsPostingV4",
+  "path": "/v4/posting/fbs/ship",
+  "spec": "seller",
+  "tags": [
+   "FBS&rFBSMarks"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbs-rfbsmarks/PostingAPI_ShipFbsPostingPackage.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_ShipFbsPostingPackage",
+  "path": "/v4/posting/fbs/ship/package",
+  "spec": "seller",
+  "tags": [
+   "FBS&rFBSMarks"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbs-rfbsmarks/PostingAPI_FbsPostingProductExemplarSetV6.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_FbsPostingProductExemplarSetV6",
+  "path": "/v6/fbs/posting/product/exemplar/set",
+  "spec": "seller",
+  "tags": [
+   "FBS&rFBSMarks"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbs-rfbsmarks/PostingAPI_FbsPostingProductExemplarCreateOrGetV6.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_FbsPostingProductExemplarCreateOrGetV6",
+  "path": "/v6/fbs/posting/product/exemplar/create-or-get",
+  "spec": "seller",
+  "tags": [
+   "FBS&rFBSMarks"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbs-rfbsmarks/PostingAPI_FbsPostingProductExemplarStatusV5.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_FbsPostingProductExemplarStatusV5",
+  "path": "/v5/fbs/posting/product/exemplar/status",
+  "spec": "seller",
+  "tags": [
+   "FBS&rFBSMarks"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbs-rfbsmarks/PostingAPI_FbsPostingProductExemplarValidateV5.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_FbsPostingProductExemplarValidateV5",
+  "path": "/v5/fbs/posting/product/exemplar/validate",
+  "spec": "seller",
+  "tags": [
+   "FBS&rFBSMarks"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbs-rfbsmarks/PostingAPI_FbsPostingProductExemplarUpdate.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_FbsPostingProductExemplarUpdate",
+  "path": "/v1/fbs/posting/product/exemplar/update",
+  "spec": "seller",
+  "tags": [
+   "FBS&rFBSMarks"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbs/CarriageAPI_CarriageCreate.md",
+  "method": "POST",
+  "operation_id": "CarriageAPI_CarriageCreate",
+  "path": "/v1/carriage/create",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbs/CarriageAPI_CarriageApprove.md",
+  "method": "POST",
+  "operation_id": "CarriageAPI_CarriageApprove",
+  "path": "/v1/carriage/approve",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbs/CarriageAPI_SetPostings.md",
+  "method": "POST",
+  "operation_id": "CarriageAPI_SetPostings",
+  "path": "/v1/carriage/set-postings",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbs/CarriageAPI_CarriageCancel.md",
+  "method": "POST",
+  "operation_id": "CarriageAPI_CarriageCancel",
+  "path": "/v1/carriage/cancel",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbs/CarriageAPI_CarriageDeliveryList.md",
+  "method": "POST",
+  "operation_id": "CarriageAPI_CarriageDeliveryList",
+  "path": "/v1/carriage/delivery/list",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbs/CarriageAPI_CarriageDeliveryListV2.md",
+  "method": "POST",
+  "operation_id": "CarriageAPI_CarriageDeliveryListV2",
+  "path": "/v2/carriage/delivery/list",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbs/PostingAPI_PostingFBSActCreate.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_PostingFBSActCreate",
+  "path": "/v2/posting/fbs/act/create",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbs/PostingAPI_GetCarriageAvailableList.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_GetCarriageAvailableList",
+  "path": "/v1/posting/carriage-available/list",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbs/CarriageGet.md",
+  "method": "POST",
+  "operation_id": "CarriageGet",
+  "path": "/v1/carriage/get",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbs/CarriageCourierContactSet.md",
+  "method": "POST",
+  "operation_id": "CarriageCourierContactSet",
+  "path": "/v1/carriage/courier-contact/set",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbs/CarriageCourierContactGet.md",
+  "method": "POST",
+  "operation_id": "CarriageCourierContactGet",
+  "path": "/v1/carriage/courier-contact/get",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbs/FbsSplit.md",
+  "method": "POST",
+  "operation_id": "FbsSplit",
+  "path": "/v1/posting/fbs/split",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbs/PostingAPI_ActPostingList.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_ActPostingList",
+  "path": "/v2/posting/fbs/act/get-postings",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbs/PostingAPI_PostingFBSActGetContainerLabels.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_PostingFBSActGetContainerLabels",
+  "path": "/v2/posting/fbs/act/get-container-labels",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbs/PostingAPI_PostingFBSGetBarcode.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_PostingFBSGetBarcode",
+  "path": "/v2/posting/fbs/act/get-barcode",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbs/PostingAPI_PostingFBSGetBarcodeText.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_PostingFBSGetBarcodeText",
+  "path": "/v2/posting/fbs/act/get-barcode/text",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBS"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/seller-deliveryfbs/PostingAPI_PostingFBSDigitalActCheckStatus.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_PostingFBSDigitalActCheckStatus",
+  "path": "/v2/posting/fbs/digital/act/check-status",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbs/PostingAPI_PostingFBSGetAct.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_PostingFBSGetAct",
+  "path": "/v2/posting/fbs/act/get-pdf",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbs/CarriageActDiscrepancyPDF.md",
+  "method": "POST",
+  "operation_id": "CarriageActDiscrepancyPDF",
+  "path": "/v1/carriage/act-discrepancy/pdf",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbs/PostingAPI_FbsActList.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_FbsActList",
+  "path": "/v2/posting/fbs/act/list",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBS"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/seller-deliveryfbs/PostingAPI_PostingFBSGetDigitalAct.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_PostingFBSGetDigitalAct",
+  "path": "/v2/posting/fbs/digital/act/get-pdf",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbs/PostingAPI_PostingFBSActCheckStatus.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_PostingFBSActCheckStatus",
+  "path": "/v2/posting/fbs/act/check-status",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbs/PostingFbsTraceableSplit.md",
+  "method": "POST",
+  "operation_id": "PostingFbsTraceableSplit",
+  "path": "/v1/posting/fbs/traceable/split",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbs/PostingFbsProductTraceableAttribute.md",
+  "method": "POST",
+  "operation_id": "PostingFbsProductTraceableAttribute",
+  "path": "/v1/posting/fbs/product/traceable/attribute",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbs/CarriageEttnStatus.md",
+  "method": "POST",
+  "operation_id": "CarriageEttnStatus",
+  "path": "/v1/carriage/ettn/status",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbs/AssemblyCarriagePostingList.md",
+  "method": "POST",
+  "operation_id": "AssemblyCarriagePostingList",
+  "path": "/v1/assembly/carriage/posting/list",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbs/AssemblyCarriageProductList.md",
+  "method": "POST",
+  "operation_id": "AssemblyCarriageProductList",
+  "path": "/v1/assembly/carriage/product/list",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbs/AssemblyFbsPostingList.md",
+  "method": "POST",
+  "operation_id": "AssemblyFbsPostingList",
+  "path": "/v1/assembly/fbs/posting/list",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbs/AssemblyFbsProductList.md",
+  "method": "POST",
+  "operation_id": "AssemblyFbsProductList",
+  "path": "/v1/assembly/fbs/product/list",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryrfbs/PostingAPI_FbsPostingTrackingNumberSet.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_FbsPostingTrackingNumberSet",
+  "path": "/v2/fbs/posting/tracking-number/set",
+  "spec": "seller",
+  "tags": [
+   "DeliveryrFBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryrfbs/PostingAPI_FbsPostingDelivering.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_FbsPostingDelivering",
+  "path": "/v2/fbs/posting/delivering",
+  "spec": "seller",
+  "tags": [
+   "DeliveryrFBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryrfbs/PostingAPI_FbsPostingLastMile.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_FbsPostingLastMile",
+  "path": "/v2/fbs/posting/last-mile",
+  "spec": "seller",
+  "tags": [
+   "DeliveryrFBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryrfbs/PostingAPI_FbsPostingDelivered.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_FbsPostingDelivered",
+  "path": "/v2/fbs/posting/delivered",
+  "spec": "seller",
+  "tags": [
+   "DeliveryrFBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryrfbs/PostingAPI_PostingTimeslotChangeRestrictions.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_PostingTimeslotChangeRestrictions",
+  "path": "/v1/posting/fbs/timeslot/change-restrictions",
+  "spec": "seller",
+  "tags": [
+   "DeliveryrFBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryrfbs/PostingAPI_SetPostingTimeslot.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_SetPostingTimeslot",
+  "path": "/v1/posting/fbs/timeslot/set",
+  "spec": "seller",
+  "tags": [
+   "DeliveryrFBS"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/seller-deliveryrfbs/PostingAPI_SetPostingCutoff.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_SetPostingCutoff",
+  "path": "/v1/posting/cutoff/set",
+  "spec": "seller",
+  "tags": [
+   "DeliveryrFBS"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/seller-fbs/PostingAPI_GetFbsPostingUnfulfilledList.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_GetFbsPostingUnfulfilledList",
+  "path": "/v3/posting/fbs/unfulfilled/list",
+  "spec": "seller",
+  "tags": [
+   "FBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbs/PostingFbsUnfulfilledList.md",
+  "method": "POST",
+  "operation_id": "PostingFbsUnfulfilledList",
+  "path": "/v4/posting/fbs/unfulfilled/list",
+  "spec": "seller",
+  "tags": [
+   "FBS"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/seller-fbs/PostingAPI_GetFbsPostingListV3.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_GetFbsPostingListV3",
+  "path": "/v3/posting/fbs/list",
+  "spec": "seller",
+  "tags": [
+   "FBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbs/PostingFbsList.md",
+  "method": "POST",
+  "operation_id": "PostingFbsList",
+  "path": "/v4/posting/fbs/list",
+  "spec": "seller",
+  "tags": [
+   "FBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbs/PostingAPI_GetFbsPostingV3.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_GetFbsPostingV3",
+  "path": "/v3/posting/fbs/get",
+  "spec": "seller",
+  "tags": [
+   "FBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbs/PostingAPI_GetFbsPostingByBarcode.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_GetFbsPostingByBarcode",
+  "path": "/v2/posting/fbs/get-by-barcode",
+  "spec": "seller",
+  "tags": [
+   "FBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbs/PostingAPI_PostingMultiBoxQtySetV3.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_PostingMultiBoxQtySetV3",
+  "path": "/v3/posting/multiboxqty/set",
+  "spec": "seller",
+  "tags": [
+   "FBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbs/PostingAPI_ListCountryProductFbsPostingV2.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_ListCountryProductFbsPostingV2",
+  "path": "/v2/posting/fbs/product/country/list",
+  "spec": "seller",
+  "tags": [
+   "FBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbs/PostingAPI_SetCountryProductFbsPostingV2.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_SetCountryProductFbsPostingV2",
+  "path": "/v2/posting/fbs/product/country/set",
+  "spec": "seller",
+  "tags": [
+   "FBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbs/PostingAPI_GetRestrictions.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_GetRestrictions",
+  "path": "/v1/posting/fbs/restrictions",
+  "spec": "seller",
+  "tags": [
+   "FBS"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/seller-fbs/PostingAPI_PostingFBSPackageLabel.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_PostingFBSPackageLabel",
+  "path": "/v2/posting/fbs/package-label",
+  "spec": "seller",
+  "tags": [
+   "FBS"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/seller-fbs/PostingAPI_CreateLabelBatch.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_CreateLabelBatch",
+  "path": "/v1/posting/fbs/package-label/create",
+  "spec": "seller",
+  "tags": [
+   "FBS"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/seller-fbs/PostingAPI_CreateLabelBatchV2.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_CreateLabelBatchV2",
+  "path": "/v2/posting/fbs/package-label/create",
+  "spec": "seller",
+  "tags": [
+   "FBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbs/PostingFbsPackageLabelCreate.md",
+  "method": "POST",
+  "operation_id": "PostingFbsPackageLabelCreate",
+  "path": "/v3/posting/fbs/package-label/create",
+  "spec": "seller",
+  "tags": [
+   "FBS"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/seller-fbs/PostingAPI_GetLabelBatch.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_GetLabelBatch",
+  "path": "/v1/posting/fbs/package-label/get",
+  "spec": "seller",
+  "tags": [
+   "FBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbs/PostingFbsPackageLabelGet.md",
+  "method": "POST",
+  "operation_id": "PostingFbsPackageLabelGet",
+  "path": "/v2/posting/fbs/package-label/get",
+  "spec": "seller",
+  "tags": [
+   "FBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbs/PostingAPI_GetPostingFbsCancelReasonV1.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_GetPostingFbsCancelReasonV1",
+  "path": "/v1/posting/fbs/cancel-reason",
+  "spec": "seller",
+  "tags": [
+   "FBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbs/PostingAPI_GetPostingFbsCancelReasonList.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_GetPostingFbsCancelReasonList",
+  "path": "/v2/posting/fbs/cancel-reason/list",
+  "spec": "seller",
+  "tags": [
+   "FBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbs/PostingAPI_CancelFbsPostingProduct.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_CancelFbsPostingProduct",
+  "path": "/v2/posting/fbs/product/cancel",
+  "spec": "seller",
+  "tags": [
+   "FBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbs/PostingAPI_CancelFbsPosting.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_CancelFbsPosting",
+  "path": "/v2/posting/fbs/cancel",
+  "spec": "seller",
+  "tags": [
+   "FBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbs/PostingAPI_MoveFbsPostingToArbitration.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_MoveFbsPostingToArbitration",
+  "path": "/v2/posting/fbs/arbitration",
+  "spec": "seller",
+  "tags": [
+   "FBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbs/PostingAPI_MoveFbsPostingToAwaitingDelivery.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_MoveFbsPostingToAwaitingDelivery",
+  "path": "/v2/posting/fbs/awaiting-delivery",
+  "spec": "seller",
+  "tags": [
+   "FBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbs/PostingAPI_PostingFBSPickupCodeVerify.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_PostingFBSPickupCodeVerify",
+  "path": "/v1/posting/fbs/pick-up-code/verify",
+  "spec": "seller",
+  "tags": [
+   "FBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbs/PostingAPI_GetEtgb.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_GetEtgb",
+  "path": "/v1/posting/global/etgb",
+  "spec": "seller",
+  "tags": [
+   "FBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbs/PostingAPI_UnpaidLegalProductList.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_UnpaidLegalProductList",
+  "path": "/v1/posting/unpaid-legal/product/list",
+  "spec": "seller",
+  "tags": [
+   "FBS"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-rfbsreturnsapi/RFBSReturnsAPI_ReturnsRfbsListV2.md",
+  "method": "POST",
+  "operation_id": "RFBSReturnsAPI_ReturnsRfbsListV2",
+  "path": "/v2/returns/rfbs/list",
+  "spec": "seller",
+  "tags": [
+   "RFBSReturnsAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-rfbsreturnsapi/RFBSReturnsAPI_ReturnsRfbsGetV2.md",
+  "method": "POST",
+  "operation_id": "RFBSReturnsAPI_ReturnsRfbsGetV2",
+  "path": "/v2/returns/rfbs/get",
+  "spec": "seller",
+  "tags": [
+   "RFBSReturnsAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-rfbsreturnsapi/ReturnsAPI_ReturnsRfbsActionSet.md",
+  "method": "POST",
+  "operation_id": "ReturnsAPI_ReturnsRfbsActionSet",
+  "path": "/v1/returns/rfbs/action/set",
+  "spec": "seller",
+  "tags": [
+   "RFBSReturnsAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-cancellationapi/CancellationAPI_GetConditionalCancellationListV2.md",
+  "method": "POST",
+  "operation_id": "CancellationAPI_GetConditionalCancellationListV2",
+  "path": "/v2/conditional-cancellation/list",
+  "spec": "seller",
+  "tags": [
+   "CancellationAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-cancellationapi/CancellationAPI_ConditionalCancellationApproveV2.md",
+  "method": "POST",
+  "operation_id": "CancellationAPI_ConditionalCancellationApproveV2",
+  "path": "/v2/conditional-cancellation/approve",
+  "spec": "seller",
+  "tags": [
+   "CancellationAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-cancellationapi/CancellationAPI_ConditionalCancellationRejectV2.md",
+  "method": "POST",
+  "operation_id": "CancellationAPI_ConditionalCancellationRejectV2",
+  "path": "/v2/conditional-cancellation/reject",
+  "spec": "seller",
+  "tags": [
+   "CancellationAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-returnsapi/returnsList.md",
+  "method": "POST",
+  "operation_id": "returnsList",
+  "path": "/v1/returns/list",
+  "spec": "seller",
+  "tags": [
+   "ReturnsAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-returnapi/returnsCompanyFBSInfo.md",
+  "method": "POST",
+  "operation_id": "returnsCompanyFBSInfo",
+  "path": "/v1/returns/company/fbs/info",
+  "spec": "seller",
+  "tags": [
+   "ReturnAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-returnsapi/UtilizationHistory.md",
+  "method": "POST",
+  "operation_id": "UtilizationHistory",
+  "path": "/v1/returns/settings/utilization/history",
+  "spec": "seller",
+  "tags": [
+   "ReturnsAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-returnsapi/UtilizationInfo.md",
+  "method": "POST",
+  "operation_id": "UtilizationInfo",
+  "path": "/v1/returns/settings/utilization/info",
+  "spec": "seller",
+  "tags": [
+   "ReturnsAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-returnsapi/UtilizationUpdate.md",
+  "method": "POST",
+  "operation_id": "UtilizationUpdate",
+  "path": "/v1/returns/settings/utilization/update",
+  "spec": "seller",
+  "tags": [
+   "ReturnsAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-returnapi/ReturnAPI_GiveoutIsEnabled.md",
+  "method": "POST",
+  "operation_id": "ReturnAPI_GiveoutIsEnabled",
+  "path": "/v1/return/giveout/is-enabled",
+  "spec": "seller",
+  "tags": [
+   "ReturnAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-returnapi/ReturnAPI_GiveoutList.md",
+  "method": "POST",
+  "operation_id": "ReturnAPI_GiveoutList",
+  "path": "/v1/return/giveout/list",
+  "spec": "seller",
+  "tags": [
+   "ReturnAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-returnapi/ReturnAPI_GiveoutInfo.md",
+  "method": "POST",
+  "operation_id": "ReturnAPI_GiveoutInfo",
+  "path": "/v1/return/giveout/info",
+  "spec": "seller",
+  "tags": [
+   "ReturnAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-returnapi/ReturnAPI_GiveoutGetBarcode.md",
+  "method": "POST",
+  "operation_id": "ReturnAPI_GiveoutGetBarcode",
+  "path": "/v1/return/giveout/barcode",
+  "spec": "seller",
+  "tags": [
+   "ReturnAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-returnapi/ReturnAPI_GiveoutGetPDF.md",
+  "method": "POST",
+  "operation_id": "ReturnAPI_GiveoutGetPDF",
+  "path": "/v1/return/giveout/get-pdf",
+  "spec": "seller",
+  "tags": [
+   "ReturnAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-returnapi/ReturnAPI_GiveoutGetPNG.md",
+  "method": "POST",
+  "operation_id": "ReturnAPI_GiveoutGetPNG",
+  "path": "/v1/return/giveout/get-png",
+  "spec": "seller",
+  "tags": [
+   "ReturnAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-returnapi/ReturnAPI_GiveoutBarcodeReset.md",
+  "method": "POST",
+  "operation_id": "ReturnAPI_GiveoutBarcodeReset",
+  "path": "/v1/return/giveout/barcode-reset",
+  "spec": "seller",
+  "tags": [
+   "ReturnAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-chatapi/ChatAPI_ChatSendFile.md",
+  "method": "POST",
+  "operation_id": "ChatAPI_ChatSendFile",
+  "path": "/v1/chat/send/file",
+  "spec": "seller",
+  "tags": [
+   "ChatAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-chatapi/ChatAPI_ChatListV3.md",
+  "method": "POST",
+  "operation_id": "ChatAPI_ChatListV3",
+  "path": "/v3/chat/list",
+  "spec": "seller",
+  "tags": [
+   "ChatAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-chatapi/ChatAPI_ChatHistoryV3.md",
+  "method": "POST",
+  "operation_id": "ChatAPI_ChatHistoryV3",
+  "path": "/v3/chat/history",
+  "spec": "seller",
+  "tags": [
+   "ChatAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-supplierapi/InvoiceAPI_InvoiceCreateOrUpdateV2.md",
+  "method": "POST",
+  "operation_id": "InvoiceAPI_InvoiceCreateOrUpdateV2",
+  "path": "/v2/invoice/create-or-update",
+  "spec": "seller",
+  "tags": [
+   "SupplierAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-supplierapi/invoice_upload.md",
+  "method": "POST",
+  "operation_id": "invoice_upload",
+  "path": "/v1/invoice/file/upload",
+  "spec": "seller",
+  "tags": [
+   "SupplierAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-supplierapi/invoice_getV2.md",
+  "method": "POST",
+  "operation_id": "invoice_getV2",
+  "path": "/v2/invoice/get",
+  "spec": "seller",
+  "tags": [
+   "SupplierAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-supplierapi/invoice_delete.md",
+  "method": "POST",
+  "operation_id": "invoice_delete",
+  "path": "/v1/invoice/delete",
+  "spec": "seller",
+  "tags": [
+   "SupplierAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-reportapi/ReportAPI_ReportInfo.md",
+  "method": "POST",
+  "operation_id": "ReportAPI_ReportInfo",
+  "path": "/v1/report/info",
+  "spec": "seller",
+  "tags": [
+   "ReportAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-reportapi/ReportAPI_ReportList.md",
+  "method": "POST",
+  "operation_id": "ReportAPI_ReportList",
+  "path": "/v1/report/list",
+  "spec": "seller",
+  "tags": [
+   "ReportAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-reportapi/ReportAPI_CreateCompanyProductsReport.md",
+  "method": "POST",
+  "operation_id": "ReportAPI_CreateCompanyProductsReport",
+  "path": "/v1/report/products/create",
+  "spec": "seller",
+  "tags": [
+   "ReportAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-reportapi/ReportAPI_ReportReturnsCreate.md",
+  "method": "POST",
+  "operation_id": "ReportAPI_ReportReturnsCreate",
+  "path": "/v2/report/returns/create",
+  "spec": "seller",
+  "tags": [
+   "ReportAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-reportapi/ReportAPI_CreateCompanyPostingsReport.md",
+  "method": "POST",
+  "operation_id": "ReportAPI_CreateCompanyPostingsReport",
+  "path": "/v1/report/postings/create",
+  "spec": "seller",
+  "tags": [
+   "ReportAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-reportapi/FinanceAPI_FinanceCashFlowStatementList.md",
+  "method": "POST",
+  "operation_id": "FinanceAPI_FinanceCashFlowStatementList",
+  "path": "/v1/finance/cash-flow-statement/list",
+  "spec": "seller",
+  "tags": [
+   "ReportAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-reportapi/ReportAPI_CreateDiscountedReport.md",
+  "method": "POST",
+  "operation_id": "ReportAPI_CreateDiscountedReport",
+  "path": "/v1/report/discounted/create",
+  "spec": "seller",
+  "tags": [
+   "ReportAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-reportapi/ReportAPI_CreateStockByWarehouseReport.md",
+  "method": "POST",
+  "operation_id": "ReportAPI_CreateStockByWarehouseReport",
+  "path": "/v1/report/warehouse/stock",
+  "spec": "seller",
+  "tags": [
+   "ReportAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-reportapi/CreatePlacementByProductsReport.md",
+  "method": "POST",
+  "operation_id": "CreatePlacementByProductsReport",
+  "path": "/v1/report/placement/by-products/create",
+  "spec": "seller",
+  "tags": [
+   "ReportAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-reportapi/CreatePlacementBySuppliesReport.md",
+  "method": "POST",
+  "operation_id": "CreatePlacementBySuppliesReport",
+  "path": "/v1/report/placement/by-supplies/create",
+  "spec": "seller",
+  "tags": [
+   "ReportAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-reportapi/CreateCompanyMarkedProductsSalesReport.md",
+  "method": "POST",
+  "operation_id": "CreateCompanyMarkedProductsSalesReport",
+  "path": "/v1/report/marked-products-sales/create",
+  "spec": "seller",
+  "tags": [
+   "ReportAPI"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/seller-reportapi/CreateCompanyFinanceRealizationPostingReport.md",
+  "method": "POST",
+  "operation_id": "CreateCompanyFinanceRealizationPostingReport",
+  "path": "/v1/report/realization/posting/create",
+  "spec": "seller",
+  "tags": [
+   "ReportAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-analyticsapi/AnalyticsAPI_AnalyticsGetStockOnWarehousesV2.md",
+  "method": "POST",
+  "operation_id": "AnalyticsAPI_AnalyticsGetStockOnWarehousesV2",
+  "path": "/v2/analytics/stock_on_warehouses",
+  "spec": "seller",
+  "tags": [
+   "AnalyticsAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-analyticsapi/AnalyticsAPI_StocksTurnover.md",
+  "method": "POST",
+  "operation_id": "AnalyticsAPI_StocksTurnover",
+  "path": "/v1/analytics/turnover/stocks",
+  "spec": "seller",
+  "tags": [
+   "AnalyticsAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-analyticsapi/AnalyticsAPI_AnalyticsStocks.md",
+  "method": "POST",
+  "operation_id": "AnalyticsAPI_AnalyticsStocks",
+  "path": "/v1/analytics/stocks",
+  "spec": "seller",
+  "tags": [
+   "AnalyticsAPI"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/seller-financeapi/FinanceAPI_GetRealizationReportV2.md",
+  "method": "POST",
+  "operation_id": "FinanceAPI_GetRealizationReportV2",
+  "path": "/v2/finance/realization",
+  "spec": "seller",
+  "tags": [
+   "FinanceAPI"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/seller-financeapi/FinanceAPI_GetRealizationReportV1.md",
+  "method": "POST",
+  "operation_id": "FinanceAPI_GetRealizationReportV1",
+  "path": "/v1/finance/realization/posting",
+  "spec": "seller",
+  "tags": [
+   "FinanceAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-financeapi/FinanceAPI_FinanceTransactionListV3.md",
+  "method": "POST",
+  "operation_id": "FinanceAPI_FinanceTransactionListV3",
+  "path": "/v3/finance/transaction/list",
+  "spec": "seller",
+  "tags": [
+   "FinanceAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-financeapi/FinanceAPI_FinanceTransactionTotalV3.md",
+  "method": "POST",
+  "operation_id": "FinanceAPI_FinanceTransactionTotalV3",
+  "path": "/v3/finance/transaction/totals",
+  "spec": "seller",
+  "tags": [
+   "FinanceAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-financeapi/ReportAPI_CreateDocumentB2BSalesReport.md",
+  "method": "POST",
+  "operation_id": "ReportAPI_CreateDocumentB2BSalesReport",
+  "path": "/v1/finance/document-b2b-sales",
+  "spec": "seller",
+  "tags": [
+   "FinanceAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-financeapi/ReportAPI_CreateDocumentB2BSalesJSONReport.md",
+  "method": "POST",
+  "operation_id": "ReportAPI_CreateDocumentB2BSalesJSONReport",
+  "path": "/v1/finance/document-b2b-sales/json",
+  "spec": "seller",
+  "tags": [
+   "FinanceAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-financeapi/ReportAPI_CreateMutualSettlementReport.md",
+  "method": "POST",
+  "operation_id": "ReportAPI_CreateMutualSettlementReport",
+  "path": "/v1/finance/mutual-settlement",
+  "spec": "seller",
+  "tags": [
+   "FinanceAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-financeapi/GetFinanceProductsBuyout.md",
+  "method": "POST",
+  "operation_id": "GetFinanceProductsBuyout",
+  "path": "/v1/finance/products/buyout",
+  "spec": "seller",
+  "tags": [
+   "FinanceAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-financeapi/ReportAPI_GetCompensationReport.md",
+  "method": "POST",
+  "operation_id": "ReportAPI_GetCompensationReport",
+  "path": "/v1/finance/compensation",
+  "spec": "seller",
+  "tags": [
+   "FinanceAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-financeapi/ReportAPI_GetDecompensationReport.md",
+  "method": "POST",
+  "operation_id": "ReportAPI_GetDecompensationReport",
+  "path": "/v1/finance/decompensation",
+  "spec": "seller",
+  "tags": [
+   "FinanceAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-receipt/GetReceipt.md",
+  "method": "POST",
+  "operation_id": "GetReceipt",
+  "path": "/v1/receipts/get",
+  "spec": "seller",
+  "tags": [
+   "Receipt"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-receipt/ReceiptsSellerList.md",
+  "method": "POST",
+  "operation_id": "ReceiptsSellerList",
+  "path": "/v1/receipts/seller/list",
+  "spec": "seller",
+  "tags": [
+   "Receipt"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-receipt/UploadReceipt.md",
+  "method": "POST",
+  "operation_id": "UploadReceipt",
+  "path": "/v1/receipts/upload",
+  "spec": "seller",
+  "tags": [
+   "Receipt"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-sellerrating/RatingAPI_RatingSummaryV1.md",
+  "method": "POST",
+  "operation_id": "RatingAPI_RatingSummaryV1",
+  "path": "/v1/rating/summary",
+  "spec": "seller",
+  "tags": [
+   "SellerRating"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-sellerrating/RatingAPI_RatingHistoryV1.md",
+  "method": "POST",
+  "operation_id": "RatingAPI_RatingHistoryV1",
+  "path": "/v1/rating/history",
+  "spec": "seller",
+  "tags": [
+   "SellerRating"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-sellerrating/RatingAPI_GetFBSRatingIndexInfoV1.md",
+  "method": "POST",
+  "operation_id": "RatingAPI_GetFBSRatingIndexInfoV1",
+  "path": "/v1/rating/index/fbs/info",
+  "spec": "seller",
+  "tags": [
+   "SellerRating"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-sellerrating/RatingAPI_ListFBSRatingIndexPostingsV1.md",
+  "method": "POST",
+  "operation_id": "RatingAPI_ListFBSRatingIndexPostingsV1",
+  "path": "/v1/rating/index/fbs/posting/list",
+  "spec": "seller",
+  "tags": [
+   "SellerRating"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-digital/UploadPostingCodes.md",
+  "method": "POST",
+  "operation_id": "UploadPostingCodes",
+  "path": "/v1/posting/digital/codes/upload",
+  "spec": "seller",
+  "tags": [
+   "Digital"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/seller-digital/ListPostingCodes.md",
+  "method": "POST",
+  "operation_id": "ListPostingCodes",
+  "path": "/v1/posting/digital/list",
+  "spec": "seller",
+  "tags": [
+   "Digital"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-digital/DigitalProductAPI_StocksImport.md",
+  "method": "POST",
+  "operation_id": "DigitalProductAPI_StocksImport",
+  "path": "/v1/product/digital/stocks/import",
+  "spec": "seller",
+  "tags": [
+   "Digital"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-reviewapi/ReviewAPI_CommentCreate.md",
+  "method": "POST",
+  "operation_id": "ReviewAPI_CommentCreate",
+  "path": "/v1/review/comment/create",
+  "spec": "seller",
+  "tags": [
+   "ReviewAPI"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/seller-reviewapi/ReviewAPI_CommentDelete.md",
+  "method": "POST",
+  "operation_id": "ReviewAPI_CommentDelete",
+  "path": "/v1/review/comment/delete",
+  "spec": "seller",
+  "tags": [
+   "ReviewAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-reviewapi/ReviewCommentDeleteV2.md",
+  "method": "POST",
+  "operation_id": "ReviewCommentDeleteV2",
+  "path": "/v2/review/comment/delete",
+  "spec": "seller",
+  "tags": [
+   "ReviewAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-reviewapi/ReviewAPI_CommentList.md",
+  "method": "POST",
+  "operation_id": "ReviewAPI_CommentList",
+  "path": "/v1/review/comment/list",
+  "spec": "seller",
+  "tags": [
+   "ReviewAPI"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/seller-reviewapi/ReviewAPI_ReviewChangeStatus.md",
+  "method": "POST",
+  "operation_id": "ReviewAPI_ReviewChangeStatus",
+  "path": "/v1/review/change-status",
+  "spec": "seller",
+  "tags": [
+   "ReviewAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-reviewapi/ReviewChangeStatusV2.md",
+  "method": "POST",
+  "operation_id": "ReviewChangeStatusV2",
+  "path": "/v2/review/change-status",
+  "spec": "seller",
+  "tags": [
+   "ReviewAPI"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/seller-reviewapi/ReviewAPI_ReviewCount.md",
+  "method": "POST",
+  "operation_id": "ReviewAPI_ReviewCount",
+  "path": "/v1/review/count",
+  "spec": "seller",
+  "tags": [
+   "ReviewAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-reviewapi/ReviewCountV2.md",
+  "method": "POST",
+  "operation_id": "ReviewCountV2",
+  "path": "/v2/review/count",
+  "spec": "seller",
+  "tags": [
+   "ReviewAPI"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/seller-reviewapi/ReviewAPI_ReviewInfo.md",
+  "method": "POST",
+  "operation_id": "ReviewAPI_ReviewInfo",
+  "path": "/v1/review/info",
+  "spec": "seller",
+  "tags": [
+   "ReviewAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-reviewapi/ReviewInfoV2.md",
+  "method": "POST",
+  "operation_id": "ReviewInfoV2",
+  "path": "/v2/review/info",
+  "spec": "seller",
+  "tags": [
+   "ReviewAPI"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/seller-reviewapi/ReviewAPI_ReviewList.md",
+  "method": "POST",
+  "operation_id": "ReviewAPI_ReviewList",
+  "path": "/v1/review/list",
+  "spec": "seller",
+  "tags": [
+   "ReviewAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-reviewapi/ReviewListV2.md",
+  "method": "POST",
+  "operation_id": "ReviewListV2",
+  "path": "/v2/review/list",
+  "spec": "seller",
+  "tags": [
+   "ReviewAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-questions-answers/QuestionAnswer_Create.md",
+  "method": "POST",
+  "operation_id": "QuestionAnswer_Create",
+  "path": "/v1/question/answer/create",
+  "spec": "seller",
+  "tags": [
+   "Questions&Answers"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-questions-answers/QuestionAnswer_Delete.md",
+  "method": "POST",
+  "operation_id": "QuestionAnswer_Delete",
+  "path": "/v1/question/answer/delete",
+  "spec": "seller",
+  "tags": [
+   "Questions&Answers"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-questions-answers/QuestionAnswer_List.md",
+  "method": "POST",
+  "operation_id": "QuestionAnswer_List",
+  "path": "/v1/question/answer/list",
+  "spec": "seller",
+  "tags": [
+   "Questions&Answers"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-questions-answers/Question_ChangeStatus.md",
+  "method": "POST",
+  "operation_id": "Question_ChangeStatus",
+  "path": "/v1/question/change-status",
+  "spec": "seller",
+  "tags": [
+   "Questions&Answers"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-questions-answers/Question_Count.md",
+  "method": "POST",
+  "operation_id": "Question_Count",
+  "path": "/v1/question/count",
+  "spec": "seller",
+  "tags": [
+   "Questions&Answers"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-questions-answers/Question_Info.md",
+  "method": "POST",
+  "operation_id": "Question_Info",
+  "path": "/v1/question/info",
+  "spec": "seller",
+  "tags": [
+   "Questions&Answers"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-questions-answers/Question_List.md",
+  "method": "POST",
+  "operation_id": "Question_List",
+  "path": "/v1/question/list",
+  "spec": "seller",
+  "tags": [
+   "Questions&Answers"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-questions-answers/Question_TopSku.md",
+  "method": "POST",
+  "operation_id": "Question_TopSku",
+  "path": "/v1/question/top-sku",
+  "spec": "seller",
+  "tags": [
+   "Questions&Answers"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-betamethod/AnalyticsAPI_ManageStocks.md",
+  "method": "POST",
+  "operation_id": "AnalyticsAPI_ManageStocks",
+  "path": "/v1/analytics/manage/stocks",
+  "spec": "seller",
+  "tags": [
+   "BetaMethod"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-betamethod/AnalyticsDecommissionedGoods.md",
+  "method": "POST",
+  "operation_id": "AnalyticsDecommissionedGoods",
+  "path": "/v1/analytics/decommissioned-goods",
+  "spec": "seller",
+  "tags": [
+   "BetaMethod"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-betamethod/AnalyticsCategoryComparison.md",
+  "method": "POST",
+  "operation_id": "AnalyticsCategoryComparison",
+  "path": "/v1/analytics/category/comparison",
+  "spec": "seller",
+  "tags": [
+   "BetaMethod"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-betamethod/GetSupplyReturnsSummaryReport.md",
+  "method": "POST",
+  "operation_id": "GetSupplyReturnsSummaryReport",
+  "path": "/v1/removal/from-supply/list",
+  "spec": "seller",
+  "tags": [
+   "BetaMethod"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-betamethod/GetSupplierReturnsSummaryReport.md",
+  "method": "POST",
+  "operation_id": "GetSupplierReturnsSummaryReport",
+  "path": "/v1/removal/from-stock/list",
+  "spec": "seller",
+  "tags": [
+   "BetaMethod"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-betamethod/ProductAPI_SetProductStairwayDiscountByQuantity.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_SetProductStairwayDiscountByQuantity",
+  "path": "/v1/product/stairway-discount/by-quantity/set",
+  "spec": "seller",
+  "tags": [
+   "BetaMethod"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-betamethod/ProductAPI_GetProductStairwayDiscountByQuantity.md",
+  "method": "POST",
+  "operation_id": "ProductAPI_GetProductStairwayDiscountByQuantity",
+  "path": "/v1/product/stairway-discount/by-quantity/get",
+  "spec": "seller",
+  "tags": [
+   "BetaMethod"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-betamethod/GetFinanceBalanceV1.md",
+  "method": "POST",
+  "operation_id": "GetFinanceBalanceV1",
+  "path": "/v1/finance/balance",
+  "spec": "seller",
+  "tags": [
+   "BetaMethod"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-betamethod/GetDiscountTaskListV2.md",
+  "method": "POST",
+  "operation_id": "GetDiscountTaskListV2",
+  "path": "/v2/actions/discounts-task/list",
+  "spec": "seller",
+  "tags": [
+   "BetaMethod"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-betamethod/ProductVisibilitySet.md",
+  "method": "POST",
+  "operation_id": "ProductVisibilitySet",
+  "path": "/v1/product/visibility/set",
+  "spec": "seller",
+  "tags": [
+   "BetaMethod"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-betamethod/PostingDigitalList.md",
+  "method": "POST",
+  "operation_id": "PostingDigitalList",
+  "path": "/v2/posting/digital/list",
+  "spec": "seller",
+  "tags": [
+   "BetaMethod"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-betamethod/GetFinanceAccrualPostings.md",
+  "method": "POST",
+  "operation_id": "GetFinanceAccrualPostings",
+  "path": "/v1/finance/accrual/postings",
+  "spec": "seller",
+  "tags": [
+   "BetaMethod"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-betamethod/GetFinanceAccrualTypes.md",
+  "method": "POST",
+  "operation_id": "GetFinanceAccrualTypes",
+  "path": "/v1/finance/accrual/types",
+  "spec": "seller",
+  "tags": [
+   "BetaMethod"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-betamethod/GetFinanceAccrualByDay.md",
+  "method": "POST",
+  "operation_id": "GetFinanceAccrualByDay",
+  "path": "/v1/finance/accrual/by-day",
+  "spec": "seller",
+  "tags": [
+   "BetaMethod"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-betamethod/ProductVisibilityInfo.md",
+  "method": "POST",
+  "operation_id": "ProductVisibilityInfo",
+  "path": "/v1/product/visibility/info",
+  "spec": "seller",
+  "tags": [
+   "BetaMethod"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-betamethod/GetFbpPosting.md",
+  "method": "POST",
+  "operation_id": "GetFbpPosting",
+  "path": "/v1/posting/fbp/get",
+  "spec": "seller",
+  "tags": [
+   "BetaMethod"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-betamethod/DescriptionCategoryDependentAttributes.md",
+  "method": "POST",
+  "operation_id": "DescriptionCategoryDependentAttributes",
+  "path": "/v1/description-category/dependent-attributes",
+  "spec": "seller",
+  "tags": [
+   "BetaMethod"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-betamethod/DescriptionCategoryDependentAttributesValues.md",
+  "method": "POST",
+  "operation_id": "DescriptionCategoryDependentAttributesValues",
+  "path": "/v1/description-category/dependent-attributes/values",
+  "spec": "seller",
+  "tags": [
+   "BetaMethod"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-betamethod/AnalyticsLocalSaleTotal.md",
+  "method": "POST",
+  "operation_id": "AnalyticsLocalSaleTotal",
+  "path": "/v1/analytics/local-sale/total",
+  "spec": "seller",
+  "tags": [
+   "BetaMethod"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-betamethod/AnalyticsLocalSaleClustersItemsInfo.md",
+  "method": "POST",
+  "operation_id": "AnalyticsLocalSaleClustersItemsInfo",
+  "path": "/v1/analytics/local-sale/clusters-items/info",
+  "spec": "seller",
+  "tags": [
+   "BetaMethod"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-betamethod/AnalyticsLocalSaleItemsClustersInfo.md",
+  "method": "POST",
+  "operation_id": "AnalyticsLocalSaleItemsClustersInfo",
+  "path": "/v1/analytics/local-sale/items-clusters/info",
+  "spec": "seller",
+  "tags": [
+   "BetaMethod"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-betamethod/WarehouseRfbsReturnPointList.md",
+  "method": "POST",
+  "operation_id": "WarehouseRfbsReturnPointList",
+  "path": "/v1/warehouse/rfbs/return-point/list",
+  "spec": "seller",
+  "tags": [
+   "BetaMethod"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-betamethod/SupplyOrderShipmentPlanComplianceGet.md",
+  "method": "POST",
+  "operation_id": "SupplyOrderShipmentPlanComplianceGet",
+  "path": "/v1/supply-order/shipment-plan-compliance/get",
+  "spec": "seller",
+  "tags": [
+   "BetaMethod"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-betamethod/ReturnAPI_BoxGetByBarcode.md",
+  "method": "POST",
+  "operation_id": "ReturnAPI_BoxGetByBarcode",
+  "path": "/v1/return/box/get-by-barcode",
+  "spec": "seller",
+  "tags": [
+   "BetaMethod"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-betamethod/ProductMismatchesList.md",
+  "method": "POST",
+  "operation_id": "ProductMismatchesList",
+  "path": "/v1/product/mismatches/list",
+  "spec": "seller",
+  "tags": [
+   "BetaMethod"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-betamethod/ReportFinanceRealizationList.md",
+  "method": "POST",
+  "operation_id": "ReportFinanceRealizationList",
+  "path": "/v1/report/finance/realization/list",
+  "spec": "seller",
+  "tags": [
+   "BetaMethod"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-betamethod/CreateFinanceRealizationNumberReport.md",
+  "method": "POST",
+  "operation_id": "CreateFinanceRealizationNumberReport",
+  "path": "/v1/report/finance/realization/number/create",
+  "spec": "seller",
+  "tags": [
+   "BetaMethod"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-betamethod/CreateFinanceRealizationNumberPostingReport.md",
+  "method": "POST",
+  "operation_id": "CreateFinanceRealizationNumberPostingReport",
+  "path": "/v1/report/finance/realization/number/posting/create",
+  "spec": "seller",
+  "tags": [
+   "BetaMethod"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-productmarking/ProductMarketingInfoList.md",
+  "method": "POST",
+  "operation_id": "ProductMarketingInfoList",
+  "path": "/v1/product/marking/info/list",
+  "spec": "seller",
+  "tags": [
+   "ProductMarking"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-productmarking/ProductMarketingGtinAdd.md",
+  "method": "POST",
+  "operation_id": "ProductMarketingGtinAdd",
+  "path": "/v1/product/marking/gtin/add",
+  "spec": "seller",
+  "tags": [
+   "ProductMarking"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-productmarking/ProductMarketingGtinDelete.md",
+  "method": "POST",
+  "operation_id": "ProductMarketingGtinDelete",
+  "path": "/v1/product/marking/gtin/delete",
+  "spec": "seller",
+  "tags": [
+   "ProductMarking"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-supplyorderapi/SupplyOrderActSummaryGet.md",
+  "method": "POST",
+  "operation_id": "SupplyOrderActSummaryGet",
+  "path": "/v1/supply-order/act/summary/get",
+  "spec": "seller",
+  "tags": [
+   "SupplyOrderAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-supplyorderapi/SupplyOrderActProductGet.md",
+  "method": "POST",
+  "operation_id": "SupplyOrderActProductGet",
+  "path": "/v1/supply-order/act/product/get",
+  "spec": "seller",
+  "tags": [
+   "SupplyOrderAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-supplyorderapi/SupplyOrderActAccept.md",
+  "method": "POST",
+  "operation_id": "SupplyOrderActAccept",
+  "path": "/v1/supply-order/act/accept",
+  "spec": "seller",
+  "tags": [
+   "SupplyOrderAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-supplyorderapi/SupplyOrderActAcceptStatus.md",
+  "method": "POST",
+  "operation_id": "SupplyOrderActAcceptStatus",
+  "path": "/v1/supply-order/act/accept/status",
+  "spec": "seller",
+  "tags": [
+   "SupplyOrderAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbswarehousesetup/WarehouseAPI_ListDropOffPointsForCreateFBSWarehouse.md",
+  "method": "POST",
+  "operation_id": "WarehouseAPI_ListDropOffPointsForCreateFBSWarehouse",
+  "path": "/v1/warehouse/fbs/create/drop-off/list",
+  "spec": "seller",
+  "tags": [
+   "FBSWarehouseSetup"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbswarehousesetup/WarehouseAPI_ListDropOffPointsForUpdateFBSWarehouse.md",
+  "method": "POST",
+  "operation_id": "WarehouseAPI_ListDropOffPointsForUpdateFBSWarehouse",
+  "path": "/v1/warehouse/fbs/update/drop-off/list",
+  "spec": "seller",
+  "tags": [
+   "FBSWarehouseSetup"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbswarehousesetup/WarehouseFbsCreateDropOffTimeslotList.md",
+  "method": "POST",
+  "operation_id": "WarehouseFbsCreateDropOffTimeslotList",
+  "path": "/v1/warehouse/fbs/create/drop-off/timeslot/list",
+  "spec": "seller",
+  "tags": [
+   "FBSWarehouseSetup"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbswarehousesetup/WarehouseFbsUpdateDropOffTimeslotList.md",
+  "method": "POST",
+  "operation_id": "WarehouseFbsUpdateDropOffTimeslotList",
+  "path": "/v1/warehouse/fbs/update/drop-off/timeslot/list",
+  "spec": "seller",
+  "tags": [
+   "FBSWarehouseSetup"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbswarehousesetup/WarehouseFbsCreatePickUpTimeslotList.md",
+  "method": "POST",
+  "operation_id": "WarehouseFbsCreatePickUpTimeslotList",
+  "path": "/v1/warehouse/fbs/create/pick-up/timeslot/list",
+  "spec": "seller",
+  "tags": [
+   "FBSWarehouseSetup"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbswarehousesetup/WarehouseFbsUpdatePickUpTimeslotList.md",
+  "method": "POST",
+  "operation_id": "WarehouseFbsUpdatePickUpTimeslotList",
+  "path": "/v1/warehouse/fbs/update/pick-up/timeslot/list",
+  "spec": "seller",
+  "tags": [
+   "FBSWarehouseSetup"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbswarehousesetup/WarehouseAPI_CreateWarehouseFBS.md",
+  "method": "POST",
+  "operation_id": "WarehouseAPI_CreateWarehouseFBS",
+  "path": "/v1/warehouse/fbs/create",
+  "spec": "seller",
+  "tags": [
+   "FBSWarehouseSetup"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbswarehousesetup/UpdateWarehouseFBS.md",
+  "method": "POST",
+  "operation_id": "UpdateWarehouseFBS",
+  "path": "/v1/warehouse/fbs/update",
+  "spec": "seller",
+  "tags": [
+   "FBSWarehouseSetup"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbswarehousesetup/UpdateWarehouseFBSFirstMile.md",
+  "method": "POST",
+  "operation_id": "UpdateWarehouseFBSFirstMile",
+  "path": "/v1/warehouse/fbs/first-mile/update",
+  "spec": "seller",
+  "tags": [
+   "FBSWarehouseSetup"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbswarehousesetup/WarehouseFBSCreateReturnPointList.md",
+  "method": "POST",
+  "operation_id": "WarehouseFBSCreateReturnPointList",
+  "path": "/v1/warehouse/fbs/create/return-point/list",
+  "spec": "seller",
+  "tags": [
+   "FBSWarehouseSetup"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbswarehousesetup/WarehouseFBSUpdateReturnPointList.md",
+  "method": "POST",
+  "operation_id": "WarehouseFBSUpdateReturnPointList",
+  "path": "/v1/warehouse/fbs/update/return-point/list",
+  "spec": "seller",
+  "tags": [
+   "FBSWarehouseSetup"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbswarehousesetup/WarehouseFBSReturnMileInfo.md",
+  "method": "POST",
+  "operation_id": "WarehouseFBSReturnMileInfo",
+  "path": "/v1/warehouse/fbs/return-mile/info",
+  "spec": "seller",
+  "tags": [
+   "FBSWarehouseSetup"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbswarehousesetup/WarehouseFbsReturnMileCheck.md",
+  "method": "POST",
+  "operation_id": "WarehouseFbsReturnMileCheck",
+  "path": "/v1/warehouse/fbs/return-mile/check",
+  "spec": "seller",
+  "tags": [
+   "FBSWarehouseSetup"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbswarehousesetup/WarehouseFbsPickUpCourierCreate.md",
+  "method": "POST",
+  "operation_id": "WarehouseFbsPickUpCourierCreate",
+  "path": "/v1/warehouse/fbs/pickup/courier/create",
+  "spec": "seller",
+  "tags": [
+   "FBSWarehouseSetup"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbswarehousesetup/WarehouseFbsPickUpCourierCancel.md",
+  "method": "POST",
+  "operation_id": "WarehouseFbsPickUpCourierCancel",
+  "path": "/v1/warehouse/fbs/pickup/courier/cancel",
+  "spec": "seller",
+  "tags": [
+   "FBSWarehouseSetup"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbswarehousesetup/WarehouseFbsPickUpHistoryList.md",
+  "method": "POST",
+  "operation_id": "WarehouseFbsPickUpHistoryList",
+  "path": "/v1/warehouse/fbs/pickup/history/list",
+  "spec": "seller",
+  "tags": [
+   "FBSWarehouseSetup"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbswarehousesetup/WarehouseFbsPickUpPlanningList.md",
+  "method": "POST",
+  "operation_id": "WarehouseFbsPickUpPlanningList",
+  "path": "/v1/warehouse/fbs/pickup/planning/list",
+  "spec": "seller",
+  "tags": [
+   "FBSWarehouseSetup"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-rfbswarehousesetup/WarehouseERFBSAggregatorCreate.md",
+  "method": "POST",
+  "operation_id": "WarehouseERFBSAggregatorCreate",
+  "path": "/v1/warehouse/erfbs/aggregator/create",
+  "spec": "seller",
+  "tags": [
+   "rFBSWarehouseSetup"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-rfbswarehousesetup/WarehouseERFBSUpdate.md",
+  "method": "POST",
+  "operation_id": "WarehouseERFBSUpdate",
+  "path": "/v1/warehouse/erfbs/update",
+  "spec": "seller",
+  "tags": [
+   "rFBSWarehouseSetup"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-rfbswarehousesetup/WarehouseERFBSAggregatorDeliveryMethodUpdate.md",
+  "method": "POST",
+  "operation_id": "WarehouseERFBSAggregatorDeliveryMethodUpdate",
+  "path": "/v1/warehouse/erfbs/aggregator/delivery-method/update",
+  "spec": "seller",
+  "tags": [
+   "rFBSWarehouseSetup"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-rfbswarehousesetup/WarehouseERFBSNonIntegratedCreate.md",
+  "method": "POST",
+  "operation_id": "WarehouseERFBSNonIntegratedCreate",
+  "path": "/v1/warehouse/erfbs/non-integrated/create",
+  "spec": "seller",
+  "tags": [
+   "rFBSWarehouseSetup"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-rfbswarehousesetup/WarehouseERFBSNonIntegratedDeliveryMethodUpdate.md",
+  "method": "POST",
+  "operation_id": "WarehouseERFBSNonIntegratedDeliveryMethodUpdate",
+  "path": "/v1/warehouse/erfbs/non-integrated/delivery-method/update",
+  "spec": "seller",
+  "tags": [
+   "rFBSWarehouseSetup"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-rfbswarehousesetup/WarehouseRfbsPause.md",
+  "method": "POST",
+  "operation_id": "WarehouseRfbsPause",
+  "path": "/v1/warehouse/rfbs/pause",
+  "spec": "seller",
+  "tags": [
+   "rFBSWarehouseSetup"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-rfbswarehousesetup/WarehouseRfbsUnpause.md",
+  "method": "POST",
+  "operation_id": "WarehouseRfbsUnpause",
+  "path": "/v1/warehouse/rfbs/unpause",
+  "spec": "seller",
+  "tags": [
+   "rFBSWarehouseSetup"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-polygonapi/PolygonBind.md",
+  "method": "POST",
+  "operation_id": "PolygonBind",
+  "path": "/v2/polygon/bind",
+  "spec": "seller",
+  "tags": [
+   "PolygonAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-polygonapi/PolygonDelete.md",
+  "method": "POST",
+  "operation_id": "PolygonDelete",
+  "path": "/v1/polygon/delete",
+  "spec": "seller",
+  "tags": [
+   "PolygonAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-polygonapi/PolygonList.md",
+  "method": "POST",
+  "operation_id": "PolygonList",
+  "path": "/v1/polygon/list",
+  "spec": "seller",
+  "tags": [
+   "PolygonAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-polygonapi/PolygonTimeCoordinatesUpdate.md",
+  "method": "POST",
+  "operation_id": "PolygonTimeCoordinatesUpdate",
+  "path": "/v1/polygon/time/coordinates/update",
+  "spec": "seller",
+  "tags": [
+   "PolygonAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-polygonapi/PolygonTimeSet.md",
+  "method": "POST",
+  "operation_id": "PolygonTimeSet",
+  "path": "/v1/polygon/time/set",
+  "spec": "seller",
+  "tags": [
+   "PolygonAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-selleractions/SellerActionsCreateDiscount.md",
+  "method": "POST",
+  "operation_id": "SellerActionsCreateDiscount",
+  "path": "/v1/seller-actions/create/discount",
+  "spec": "seller",
+  "tags": [
+   "SellerActions"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-selleractions/SellerActionsCreateDiscountWithCondition.md",
+  "method": "POST",
+  "operation_id": "SellerActionsCreateDiscountWithCondition",
+  "path": "/v1/seller-actions/create/discount-with-condition",
+  "spec": "seller",
+  "tags": [
+   "SellerActions"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-selleractions/SellerActionsCreateInstallment.md",
+  "method": "POST",
+  "operation_id": "SellerActionsCreateInstallment",
+  "path": "/v1/seller-actions/create/installment",
+  "spec": "seller",
+  "tags": [
+   "SellerActions"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-selleractions/SellerActionsCreateMultiLevelDiscount.md",
+  "method": "POST",
+  "operation_id": "SellerActionsCreateMultiLevelDiscount",
+  "path": "/v1/seller-actions/create/multi-level-discount",
+  "spec": "seller",
+  "tags": [
+   "SellerActions"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-selleractions/SellerActionsCreateVoucher.md",
+  "method": "POST",
+  "operation_id": "SellerActionsCreateVoucher",
+  "path": "/v1/seller-actions/create/voucher",
+  "spec": "seller",
+  "tags": [
+   "SellerActions"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-selleractions/SellerActionsUpdateDiscount.md",
+  "method": "POST",
+  "operation_id": "SellerActionsUpdateDiscount",
+  "path": "/v1/seller-actions/update/discount",
+  "spec": "seller",
+  "tags": [
+   "SellerActions"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-selleractions/SellerActionsUpdateDiscountWithCondition.md",
+  "method": "POST",
+  "operation_id": "SellerActionsUpdateDiscountWithCondition",
+  "path": "/v1/seller-actions/update/discount-with-condition",
+  "spec": "seller",
+  "tags": [
+   "SellerActions"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-selleractions/SellerActionsUpdateInstallment.md",
+  "method": "POST",
+  "operation_id": "SellerActionsUpdateInstallment",
+  "path": "/v1/seller-actions/update/installment",
+  "spec": "seller",
+  "tags": [
+   "SellerActions"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-selleractions/SellerActionsUpdateMultiLevelDiscount.md",
+  "method": "POST",
+  "operation_id": "SellerActionsUpdateMultiLevelDiscount",
+  "path": "/v1/seller-actions/update/multi-level-discount",
+  "spec": "seller",
+  "tags": [
+   "SellerActions"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-selleractions/SellerActionsUpdateVoucher.md",
+  "method": "POST",
+  "operation_id": "SellerActionsUpdateVoucher",
+  "path": "/v1/seller-actions/update/voucher",
+  "spec": "seller",
+  "tags": [
+   "SellerActions"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-selleractions/SellerActionsProductsAdd.md",
+  "method": "POST",
+  "operation_id": "SellerActionsProductsAdd",
+  "path": "/v1/seller-actions/products/add",
+  "spec": "seller",
+  "tags": [
+   "SellerActions"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-selleractions/SellerActionsProductsCandidates.md",
+  "method": "POST",
+  "operation_id": "SellerActionsProductsCandidates",
+  "path": "/v1/seller-actions/products/candidates",
+  "spec": "seller",
+  "tags": [
+   "SellerActions"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-selleractions/SellerActionsProductsDelete.md",
+  "method": "POST",
+  "operation_id": "SellerActionsProductsDelete",
+  "path": "/v1/seller-actions/products/delete",
+  "spec": "seller",
+  "tags": [
+   "SellerActions"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-selleractions/SellerActionsProductsList.md",
+  "method": "POST",
+  "operation_id": "SellerActionsProductsList",
+  "path": "/v1/seller-actions/products/list",
+  "spec": "seller",
+  "tags": [
+   "SellerActions"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-selleractions/SellerActionsArchive.md",
+  "method": "POST",
+  "operation_id": "SellerActionsArchive",
+  "path": "/v1/seller-actions/archive",
+  "spec": "seller",
+  "tags": [
+   "SellerActions"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-selleractions/SellerActionsChangeActivity.md",
+  "method": "POST",
+  "operation_id": "SellerActionsChangeActivity",
+  "path": "/v1/seller-actions/change-activity",
+  "spec": "seller",
+  "tags": [
+   "SellerActions"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-selleractions/SellerActionsList.md",
+  "method": "POST",
+  "operation_id": "SellerActionsList",
+  "path": "/v1/seller-actions/list",
+  "spec": "seller",
+  "tags": [
+   "SellerActions"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-selleractions/SellerActionsVoucherGet.md",
+  "method": "POST",
+  "operation_id": "SellerActionsVoucherGet",
+  "path": "/v1/seller-actions/voucher/get",
+  "spec": "seller",
+  "tags": [
+   "SellerActions"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/seller-promosbeta/ActionsAutoAddProductsList.md",
+  "method": "POST",
+  "operation_id": "ActionsAutoAddProductsList",
+  "path": "/v1/actions/auto-add/products/list",
+  "spec": "seller",
+  "tags": [
+   "PromosBeta"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/seller-promosbeta/ActionsAutoAddProductsCandidates.md",
+  "method": "POST",
+  "operation_id": "ActionsAutoAddProductsCandidates",
+  "path": "/v1/actions/auto-add/products/candidates",
+  "spec": "seller",
+  "tags": [
+   "PromosBeta"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/seller-promosbeta/ActionsAutoAddProductsDelete.md",
+  "method": "POST",
+  "operation_id": "ActionsAutoAddProductsDelete",
+  "path": "/v1/actions/auto-add/products/delete",
+  "spec": "seller",
+  "tags": [
+   "PromosBeta"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/seller-promosbeta/ActionsAutoAddProductsUpdate.md",
+  "method": "POST",
+  "operation_id": "ActionsAutoAddProductsUpdate",
+  "path": "/v1/actions/auto-add/products/update",
+  "spec": "seller",
+  "tags": [
+   "PromosBeta"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-reviewapibeta/ReviewFirstReviewsCollectionPlannedProductActivate.md",
+  "method": "POST",
+  "operation_id": "ReviewFirstReviewsCollectionPlannedProductActivate",
+  "path": "/v1/review/first-reviews-collection/planned-product/activate",
+  "spec": "seller",
+  "tags": [
+   "ReviewAPIBeta"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-reviewapibeta/ReviewFirstReviewsCollectionProductAdd.md",
+  "method": "POST",
+  "operation_id": "ReviewFirstReviewsCollectionProductAdd",
+  "path": "/v1/review/first-reviews-collection/product/add",
+  "spec": "seller",
+  "tags": [
+   "ReviewAPIBeta"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-reviewapibeta/ReviewFirstReviewsCollectionProductDelete.md",
+  "method": "POST",
+  "operation_id": "ReviewFirstReviewsCollectionProductDelete",
+  "path": "/v1/review/first-reviews-collection/product/delete",
+  "spec": "seller",
+  "tags": [
+   "ReviewAPIBeta"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-reviewapibeta/ReviewFirstReviewsCollectionProductList.md",
+  "method": "POST",
+  "operation_id": "ReviewFirstReviewsCollectionProductList",
+  "path": "/v1/review/first-reviews-collection/product/list",
+  "spec": "seller",
+  "tags": [
+   "ReviewAPIBeta"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-reviewapibeta/ReviewFirstReviewsCollectionProductListDetailed.md",
+  "method": "POST",
+  "operation_id": "ReviewFirstReviewsCollectionProductListDetailed",
+  "path": "/v1/review/first-reviews-collection/product/list-detailed",
+  "spec": "seller",
+  "tags": [
+   "ReviewAPIBeta"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-reviewapibeta/ReviewFirstReviewsCollectionProductRepeat.md",
+  "method": "POST",
+  "operation_id": "ReviewFirstReviewsCollectionProductRepeat",
+  "path": "/v1/review/first-reviews-collection/product/repeat",
+  "spec": "seller",
+  "tags": [
+   "ReviewAPIBeta"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-reviewapibeta/ReviewFirstReviewsCollectionProductToggle.md",
+  "method": "POST",
+  "operation_id": "ReviewFirstReviewsCollectionProductToggle",
+  "path": "/v1/review/first-reviews-collection/product/toggle",
+  "spec": "seller",
+  "tags": [
+   "ReviewAPIBeta"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-reviewapibeta/ReviewFirstReviewsCollectionProductUpdateTarget.md",
+  "method": "POST",
+  "operation_id": "ReviewFirstReviewsCollectionProductUpdateTarget",
+  "path": "/v1/review/first-reviews-collection/product/update-target",
+  "spec": "seller",
+  "tags": [
+   "ReviewAPIBeta"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-draftdirectfbp/FbpDraftDirectSellerDlvCreate.md",
+  "method": "POST",
+  "operation_id": "FbpDraftDirectSellerDlvCreate",
+  "path": "/v1/fbp/draft/direct/seller-dlv/create",
+  "spec": "seller",
+  "tags": [
+   "DraftDirectFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-draftdirectfbp/FbpDraftDirectSellerDlvEdit.md",
+  "method": "POST",
+  "operation_id": "FbpDraftDirectSellerDlvEdit",
+  "path": "/v1/fbp/draft/direct/seller-dlv/edit",
+  "spec": "seller",
+  "tags": [
+   "DraftDirectFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-draftdirectfbp/FbpDraftDirectTimeslotEdit.md",
+  "method": "POST",
+  "operation_id": "FbpDraftDirectTimeslotEdit",
+  "path": "/v1/fbp/draft/direct/timeslot/edit",
+  "spec": "seller",
+  "tags": [
+   "DraftDirectFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-draftdirectfbp/FbpDraftDirectGetTimeslot.md",
+  "method": "POST",
+  "operation_id": "FbpDraftDirectGetTimeslot",
+  "path": "/v1/fbp/draft/direct/timeslot/get",
+  "spec": "seller",
+  "tags": [
+   "DraftDirectFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-draftdirectfbp/FbpDraftDirectCreate.md",
+  "method": "POST",
+  "operation_id": "FbpDraftDirectCreate",
+  "path": "/v1/fbp/draft/direct/create",
+  "spec": "seller",
+  "tags": [
+   "DraftDirectFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-draftdirectfbp/FbpDraftDirectDelete.md",
+  "method": "POST",
+  "operation_id": "FbpDraftDirectDelete",
+  "path": "/v1/fbp/draft/direct/delete",
+  "spec": "seller",
+  "tags": [
+   "DraftDirectFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-draftdirectfbp/FbpDraftDirectProductValidate.md",
+  "method": "POST",
+  "operation_id": "FbpDraftDirectProductValidate",
+  "path": "/v1/fbp/draft/direct/product/validate",
+  "spec": "seller",
+  "tags": [
+   "DraftDirectFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-draftdirectfbp/FbpDraftDirectRegistrate.md",
+  "method": "POST",
+  "operation_id": "FbpDraftDirectRegistrate",
+  "path": "/v1/fbp/draft/direct/registrate",
+  "spec": "seller",
+  "tags": [
+   "DraftDirectFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-draftdropofffbp/FbpDraftDropOffCreate.md",
+  "method": "POST",
+  "operation_id": "FbpDraftDropOffCreate",
+  "path": "/v1/fbp/draft/drop-off/create",
+  "spec": "seller",
+  "tags": [
+   "DraftDropOffFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-draftdropofffbp/FbpDraftDropOffDelete.md",
+  "method": "POST",
+  "operation_id": "FbpDraftDropOffDelete",
+  "path": "/v1/fbp/draft/drop-off/delete",
+  "spec": "seller",
+  "tags": [
+   "DraftDropOffFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-draftdropofffbp/FbpDraftDropOffDlvEdit.md",
+  "method": "POST",
+  "operation_id": "FbpDraftDropOffDlvEdit",
+  "path": "/v1/fbp/draft/drop-off/dlv/edit",
+  "spec": "seller",
+  "tags": [
+   "DraftDropOffFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-draftdropofffbp/FbpDraftDropOffRegistrate.md",
+  "method": "POST",
+  "operation_id": "FbpDraftDropOffRegistrate",
+  "path": "/v1/fbp/draft/drop-off/registrate",
+  "spec": "seller",
+  "tags": [
+   "DraftDropOffFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-draftdropofffbp/FbpDraftDropOffProvinceList.md",
+  "method": "POST",
+  "operation_id": "FbpDraftDropOffProvinceList",
+  "path": "/v1/fbp/draft/drop-off/province/list",
+  "spec": "seller",
+  "tags": [
+   "DraftDropOffFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-draftdropofffbp/FbpDraftDropOffPointList.md",
+  "method": "POST",
+  "operation_id": "FbpDraftDropOffPointList",
+  "path": "/v1/fbp/draft/drop-off/point/list",
+  "spec": "seller",
+  "tags": [
+   "DraftDropOffFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-draftdropofffbp/FbpDraftDropOffPointTimetable.md",
+  "method": "POST",
+  "operation_id": "FbpDraftDropOffPointTimetable",
+  "path": "/v1/fbp/draft/drop-off/point/timetable",
+  "spec": "seller",
+  "tags": [
+   "DraftDropOffFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-draftdropofffbp/FbpDraftDropOffProductValidate.md",
+  "method": "POST",
+  "operation_id": "FbpDraftDropOffProductValidate",
+  "path": "/v1/fbp/draft/drop-off/product/validate",
+  "spec": "seller",
+  "tags": [
+   "DraftDropOffFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-orderdirectfbp/FbpAPI_FbpOrderDirectCancel.md",
+  "method": "POST",
+  "operation_id": "FbpAPI_FbpOrderDirectCancel",
+  "path": "/v1/fbp/order/direct/cancel",
+  "spec": "seller",
+  "tags": [
+   "OrderDirectFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-orderdirectfbp/FbpAPI_FbpOrderDirectSellerDlvEdit.md",
+  "method": "POST",
+  "operation_id": "FbpAPI_FbpOrderDirectSellerDlvEdit",
+  "path": "/v1/fbp/order/direct/seller-dlv/edit",
+  "spec": "seller",
+  "tags": [
+   "OrderDirectFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-orderdirectfbp/FbpOrderDirectTplDlvEdit.md",
+  "method": "POST",
+  "operation_id": "FbpOrderDirectTplDlvEdit",
+  "path": "/v1/fbp/order/direct/tpl-dlv/edit",
+  "spec": "seller",
+  "tags": [
+   "OrderDirectFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-orderdirectfbp/FbpAPI_FbpEditTimeslot.md",
+  "method": "POST",
+  "operation_id": "FbpAPI_FbpEditTimeslot",
+  "path": "/v1/fbp/order/direct/timeslot/edit",
+  "spec": "seller",
+  "tags": [
+   "OrderDirectFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-orderdirectfbp/FbpAPI_FbpAvailableTimeslotList.md",
+  "method": "POST",
+  "operation_id": "FbpAPI_FbpAvailableTimeslotList",
+  "path": "/v1/fbp/order/direct/timeslot/list",
+  "spec": "seller",
+  "tags": [
+   "OrderDirectFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbp/FbpAPI_FbpCreateAct.md",
+  "method": "POST",
+  "operation_id": "FbpAPI_FbpCreateAct",
+  "path": "/v1/fbp/act-from/create",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbp/FbpAPI_FbpCheckActState.md",
+  "method": "POST",
+  "operation_id": "FbpAPI_FbpCheckActState",
+  "path": "/v1/fbp/act-from/get",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbp/FbpAPI_FbpCreateConsignmentNote.md",
+  "method": "POST",
+  "operation_id": "FbpAPI_FbpCreateConsignmentNote",
+  "path": "/v1/fbp/act-to/create",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbp/FbpAPI_FbpCheckConsignmentNoteState.md",
+  "method": "POST",
+  "operation_id": "FbpAPI_FbpCheckConsignmentNoteState",
+  "path": "/v1/fbp/act-to/get",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbp/FbpAPI_FbpArchiveGet.md",
+  "method": "POST",
+  "operation_id": "FbpAPI_FbpArchiveGet",
+  "path": "/v1/fbp/archive/get",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbp/FbpAPI_FbpArchiveList.md",
+  "method": "POST",
+  "operation_id": "FbpAPI_FbpArchiveList",
+  "path": "/v1/fbp/archive/list",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbp/FbpAPI_FbpCreateLabel.md",
+  "method": "POST",
+  "operation_id": "FbpAPI_FbpCreateLabel",
+  "path": "/v1/fbp/label/create",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbp/FbpAPI_FbpGetLabel.md",
+  "method": "POST",
+  "operation_id": "FbpAPI_FbpGetLabel",
+  "path": "/v1/fbp/label/get",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-draftpickupfbp/FbpAPI_FbpDraftPickupCreate.md",
+  "method": "POST",
+  "operation_id": "FbpAPI_FbpDraftPickupCreate",
+  "path": "/v1/fbp/draft/pick-up/create",
+  "spec": "seller",
+  "tags": [
+   "DraftPickupFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-draftpickupfbp/FbpAPI_FbpDraftPickUpDelete.md",
+  "method": "POST",
+  "operation_id": "FbpAPI_FbpDraftPickUpDelete",
+  "path": "/v1/fbp/draft/pick-up/delete",
+  "spec": "seller",
+  "tags": [
+   "DraftPickupFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-draftpickupfbp/FbpAPI_FbpDraftPickupDlvEdit.md",
+  "method": "POST",
+  "operation_id": "FbpAPI_FbpDraftPickupDlvEdit",
+  "path": "/v1/fbp/draft/pick-up/dlv/edit",
+  "spec": "seller",
+  "tags": [
+   "DraftPickupFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-draftpickupfbp/FbpAPI_FbpDraftPickUpProductValidate.md",
+  "method": "POST",
+  "operation_id": "FbpAPI_FbpDraftPickUpProductValidate",
+  "path": "/v1/fbp/draft/pick-up/product/validate",
+  "spec": "seller",
+  "tags": [
+   "DraftPickupFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbpdraft/FbpWarehouseList.md",
+  "method": "POST",
+  "operation_id": "FbpWarehouseList",
+  "path": "/v1/fbp/warehouse/list",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBPDraft"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-draftpickupfbp/FbpDraftPickUpRegistrate.md",
+  "method": "POST",
+  "operation_id": "FbpDraftPickUpRegistrate",
+  "path": "/v1/fbp/draft/pick-up/registrate",
+  "spec": "seller",
+  "tags": [
+   "DraftPickupFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbpdraft/FbpAPI_FbpDraftGet.md",
+  "method": "POST",
+  "operation_id": "FbpAPI_FbpDraftGet",
+  "path": "/v1/fbp/draft/get",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBPDraft"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbpdraft/FbpAPI_FbpDraftList.md",
+  "method": "POST",
+  "operation_id": "FbpAPI_FbpDraftList",
+  "path": "/v1/fbp/draft/list",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBPDraft"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-draftdirectfbp/FbpAPI_FbpDraftDirectTplDlvCreate.md",
+  "method": "POST",
+  "operation_id": "FbpAPI_FbpDraftDirectTplDlvCreate",
+  "path": "/v1/fbp/draft/direct/tpl-dlv/create",
+  "spec": "seller",
+  "tags": [
+   "DraftDirectFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-draftdirectfbp/FbpAPI_FbpDraftDirectTplDlvEdit.md",
+  "method": "POST",
+  "operation_id": "FbpAPI_FbpDraftDirectTplDlvEdit",
+  "path": "/v1/fbp/draft/direct/tpl-dlv/edit",
+  "spec": "seller",
+  "tags": [
+   "DraftDirectFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-orderdropofffbp/FbpAPI_FbpOrderDropOffCancel.md",
+  "method": "POST",
+  "operation_id": "FbpAPI_FbpOrderDropOffCancel",
+  "path": "/v1/fbp/order/drop-off/cancel",
+  "spec": "seller",
+  "tags": [
+   "OrderDropOffFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-orderdropofffbp/FbpAPI_FbpOrderDropOffDlvEdit.md",
+  "method": "POST",
+  "operation_id": "FbpAPI_FbpOrderDropOffDlvEdit",
+  "path": "/v1/fbp/order/drop-off/dlv/edit",
+  "spec": "seller",
+  "tags": [
+   "OrderDropOffFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-orderdropofffbp/FbpAPI_FbpOrderDropOffTimetable.md",
+  "method": "POST",
+  "operation_id": "FbpAPI_FbpOrderDropOffTimetable",
+  "path": "/v1/fbp/order/drop-off/timetable",
+  "spec": "seller",
+  "tags": [
+   "OrderDropOffFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbp/FbpAPI_FbpOrderGet.md",
+  "method": "POST",
+  "operation_id": "FbpAPI_FbpOrderGet",
+  "path": "/v1/fbp/order/get",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbp/FbpAPI_FbpOrderList.md",
+  "method": "POST",
+  "operation_id": "FbpAPI_FbpOrderList",
+  "path": "/v1/fbp/order/list",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryfbp/PostingFbpList.md",
+  "method": "POST",
+  "operation_id": "PostingFbpList",
+  "path": "/v1/posting/fbp/list",
+  "spec": "seller",
+  "tags": [
+   "DeliveryFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-orderpickupfbp/FbpAPI_FbpOrderPickUpCancel.md",
+  "method": "POST",
+  "operation_id": "FbpAPI_FbpOrderPickUpCancel",
+  "path": "/v1/fbp/order/pick-up/cancel",
+  "spec": "seller",
+  "tags": [
+   "OrderPickupFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-orderpickupfbp/FbpAPI_FbpOrderPickUpDlvEdit.md",
+  "method": "POST",
+  "operation_id": "FbpAPI_FbpOrderPickUpDlvEdit",
+  "path": "/v1/fbp/order/pick-up/dlv/edit",
+  "spec": "seller",
+  "tags": [
+   "OrderPickupFBP"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-carriageapi/CarriageContainerCreate.md",
+  "method": "POST",
+  "operation_id": "CarriageContainerCreate",
+  "path": "/v1/carriage/container/create",
+  "spec": "seller",
+  "tags": [
+   "CarriageAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-carriageapi/CarriageContainerFill.md",
+  "method": "POST",
+  "operation_id": "CarriageContainerFill",
+  "path": "/v1/carriage/container/fill",
+  "spec": "seller",
+  "tags": [
+   "CarriageAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-carriageapi/CarriageContainerApprove.md",
+  "method": "POST",
+  "operation_id": "CarriageContainerApprove",
+  "path": "/v1/carriage/container/approve",
+  "spec": "seller",
+  "tags": [
+   "CarriageAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-carriageapi/CarriageContainerPlaceInto.md",
+  "method": "POST",
+  "operation_id": "CarriageContainerPlaceInto",
+  "path": "/v1/carriage/container/place-into",
+  "spec": "seller",
+  "tags": [
+   "CarriageAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-carriageapi/CarriageContainerRemovePostings.md",
+  "method": "POST",
+  "operation_id": "CarriageContainerRemovePostings",
+  "path": "/v1/carriage/container/remove-postings",
+  "spec": "seller",
+  "tags": [
+   "CarriageAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-carriageapi/CarriageContainerRemoveFrom.md",
+  "method": "POST",
+  "operation_id": "CarriageContainerRemoveFrom",
+  "path": "/v1/carriage/container/remove-from",
+  "spec": "seller",
+  "tags": [
+   "CarriageAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-carriageapi/CarriageContainerCancel.md",
+  "method": "POST",
+  "operation_id": "CarriageContainerCancel",
+  "path": "/v1/carriage/container/cancel",
+  "spec": "seller",
+  "tags": [
+   "CarriageAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-carriageapi/CarriageContainerList.md",
+  "method": "POST",
+  "operation_id": "CarriageContainerList",
+  "path": "/v1/carriage/container/list",
+  "spec": "seller",
+  "tags": [
+   "CarriageAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-carriageapi/CarriageContainerGet.md",
+  "method": "POST",
+  "operation_id": "CarriageContainerGet",
+  "path": "/v1/carriage/container/get",
+  "spec": "seller",
+  "tags": [
+   "CarriageAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-carriageapi/CarriageContainerStatusGet.md",
+  "method": "POST",
+  "operation_id": "CarriageContainerStatusGet",
+  "path": "/v1/carriage/container/status/get",
+  "spec": "seller",
+  "tags": [
+   "CarriageAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-carriageapi/CarriageContainerTaskInfo.md",
+  "method": "POST",
+  "operation_id": "CarriageContainerTaskInfo",
+  "path": "/v1/carriage/container/task/info",
+  "spec": "seller",
+  "tags": [
+   "CarriageAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-carriageapi/CarriageContainerDocumentGet.md",
+  "method": "POST",
+  "operation_id": "CarriageContainerDocumentGet",
+  "path": "/v1/carriage/container/document/get",
+  "spec": "seller",
+  "tags": [
+   "CarriageAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-carriageapi/CarriageContainerLabelGet.md",
+  "method": "POST",
+  "operation_id": "CarriageContainerLabelGet",
+  "path": "/v1/carriage/container/label/get",
+  "spec": "seller",
+  "tags": [
+   "CarriageAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-premium/ChatAPI_ChatSendMessage.md",
+  "method": "POST",
+  "operation_id": "ChatAPI_ChatSendMessage",
+  "path": "/v1/chat/send/message",
+  "spec": "seller",
+  "tags": [
+   "Premium"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-premium/ChatAPI_ChatStart.md",
+  "method": "POST",
+  "operation_id": "ChatAPI_ChatStart",
+  "path": "/v1/chat/start",
+  "spec": "seller",
+  "tags": [
+   "Premium"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-premium/ChatAPI_ChatReadV2.md",
+  "method": "POST",
+  "operation_id": "ChatAPI_ChatReadV2",
+  "path": "/v2/chat/read",
+  "spec": "seller",
+  "tags": [
+   "Premium"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-premium/AnalyticsAPI_AnalyticsGetData.md",
+  "method": "POST",
+  "operation_id": "AnalyticsAPI_AnalyticsGetData",
+  "path": "/v1/analytics/data",
+  "spec": "seller",
+  "tags": [
+   "Premium"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-premium/AnalyticsAPI_AnalyticsProductQueries.md",
+  "method": "POST",
+  "operation_id": "AnalyticsAPI_AnalyticsProductQueries",
+  "path": "/v1/analytics/product-queries",
+  "spec": "seller",
+  "tags": [
+   "Premium"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-premium/AnalyticsAPI_AnalyticsProductQueriesDetails.md",
+  "method": "POST",
+  "operation_id": "AnalyticsAPI_AnalyticsProductQueriesDetails",
+  "path": "/v1/analytics/product-queries/details",
+  "spec": "seller",
+  "tags": [
+   "Premium"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-premium/FinanceAPI_GetRealizationByDayReportV1.md",
+  "method": "POST",
+  "operation_id": "FinanceAPI_GetRealizationByDayReportV1",
+  "path": "/v1/finance/realization/by-day",
+  "spec": "seller",
+  "tags": [
+   "Premium"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-premium/SearchQueriesAPI_SearchQueriesText.md",
+  "method": "POST",
+  "operation_id": "SearchQueriesAPI_SearchQueriesText",
+  "path": "/v1/search-queries/text",
+  "spec": "seller",
+  "tags": [
+   "Premium"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-premium/SearchQueriesAPI_SearchQueriesTop.md",
+  "method": "POST",
+  "operation_id": "SearchQueriesAPI_SearchQueriesTop",
+  "path": "/v1/search-queries/top",
+  "spec": "seller",
+  "tags": [
+   "Premium"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-premium/ProductPricesDetails.md",
+  "method": "POST",
+  "operation_id": "ProductPricesDetails",
+  "path": "/v1/product/prices/details",
+  "spec": "seller",
+  "tags": [
+   "Premium"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-cancelreasonapi/CancelReasonList.md",
+  "method": "POST",
+  "operation_id": "CancelReasonList",
+  "path": "/v1/cancel-reason/list",
+  "spec": "seller",
+  "tags": [
+   "CancelReasonAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-cancelreasonapi/CancelReasonListByOrder.md",
+  "method": "POST",
+  "operation_id": "CancelReasonListByOrder",
+  "path": "/v1/cancel-reason/list-by-order",
+  "spec": "seller",
+  "tags": [
+   "CancelReasonAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-cancelreasonapi/CancelReasonAPI_CancelReasonListByPosting.md",
+  "method": "POST",
+  "operation_id": "CancelReasonAPI_CancelReasonListByPosting",
+  "path": "/v1/cancel-reason/list-by-posting",
+  "spec": "seller",
+  "tags": [
+   "CancelReasonAPI"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/seller-deliveryapi/DeliveryCheck.md",
+  "method": "POST",
+  "operation_id": "DeliveryCheck",
+  "path": "/v1/delivery/check",
+  "spec": "seller",
+  "tags": [
+   "DeliveryAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryapi/DeliveryCheckout.md",
+  "method": "POST",
+  "operation_id": "DeliveryCheckout",
+  "path": "/v2/delivery/checkout",
+  "spec": "seller",
+  "tags": [
+   "DeliveryAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryapi/DeliveryMap.md",
+  "method": "POST",
+  "operation_id": "DeliveryMap",
+  "path": "/v1/delivery/map",
+  "spec": "seller",
+  "tags": [
+   "DeliveryAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryapi/DeliveryPointInfo.md",
+  "method": "POST",
+  "operation_id": "DeliveryPointInfo",
+  "path": "/v1/delivery/point/info",
+  "spec": "seller",
+  "tags": [
+   "DeliveryAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-deliveryapi/DeliveryAPI_DeliveryPointList.md",
+  "method": "POST",
+  "operation_id": "DeliveryAPI_DeliveryPointList",
+  "path": "/v1/delivery/point/list",
+  "spec": "seller",
+  "tags": [
+   "DeliveryAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-orderapi/OrderAPI_OrderCancel.md",
+  "method": "POST",
+  "operation_id": "OrderAPI_OrderCancel",
+  "path": "/v1/order/cancel",
+  "spec": "seller",
+  "tags": [
+   "OrderAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-orderapi/OrderAPI_OrderCancelCheck.md",
+  "method": "POST",
+  "operation_id": "OrderAPI_OrderCancelCheck",
+  "path": "/v1/order/cancel/check",
+  "spec": "seller",
+  "tags": [
+   "OrderAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-orderapi/OrderAPI_OrderCancelStatus.md",
+  "method": "POST",
+  "operation_id": "OrderAPI_OrderCancelStatus",
+  "path": "/v1/order/cancel/status",
+  "spec": "seller",
+  "tags": [
+   "OrderAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-orderapi/OrderAPI_OrderCreate.md",
+  "method": "POST",
+  "operation_id": "OrderAPI_OrderCreate",
+  "path": "/v2/order/create",
+  "spec": "seller",
+  "tags": [
+   "OrderAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-orderapi/OrderAPI_OrderCodeGet.md",
+  "method": "POST",
+  "operation_id": "OrderAPI_OrderCodeGet",
+  "path": "/v1/order/code/get",
+  "spec": "seller",
+  "tags": [
+   "OrderAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbopostingapi/PostingAPI_PostingCancel.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_PostingCancel",
+  "path": "/v1/posting/cancel",
+  "spec": "seller",
+  "tags": [
+   "FboPostingAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbopostingapi/PostingAPI_PostingCancelStatus.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_PostingCancelStatus",
+  "path": "/v1/posting/cancel/status",
+  "spec": "seller",
+  "tags": [
+   "FboPostingAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-fbopostingapi/PostingAPI_PostingMarks.md",
+  "method": "POST",
+  "operation_id": "PostingAPI_PostingMarks",
+  "path": "/v1/posting/marks",
+  "spec": "seller",
+  "tags": [
+   "FboPostingAPI"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-notification/SetNotification.md",
+  "method": "POST",
+  "operation_id": "SetNotification",
+  "path": "/v1/notification/set",
+  "spec": "seller",
+  "tags": [
+   "Notification"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-notification/UpdateNotification.md",
+  "method": "POST",
+  "operation_id": "UpdateNotification",
+  "path": "/v1/notification/update",
+  "spec": "seller",
+  "tags": [
+   "Notification"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-notification/DeleteNotification.md",
+  "method": "POST",
+  "operation_id": "DeleteNotification",
+  "path": "/v1/notification/delete",
+  "spec": "seller",
+  "tags": [
+   "Notification"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-notification/CheckNotification.md",
+  "method": "POST",
+  "operation_id": "CheckNotification",
+  "path": "/v1/notification/check",
+  "spec": "seller",
+  "tags": [
+   "Notification"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-notification/EnableNotification.md",
+  "method": "POST",
+  "operation_id": "EnableNotification",
+  "path": "/v1/notification/enable",
+  "spec": "seller",
+  "tags": [
+   "Notification"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-notification/NotificationList.md",
+  "method": "POST",
+  "operation_id": "NotificationList",
+  "path": "/v1/notification/list",
+  "spec": "seller",
+  "tags": [
+   "Notification"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/seller-notification/GetNotificationPushTypeList.md",
+  "method": "POST",
+  "operation_id": "GetNotificationPushTypeList",
+  "path": "/v1/notification/push-type/list",
+  "spec": "seller",
+  "tags": [
+   "Notification"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-campaign/ListCampaigns.md",
+  "method": "GET",
+  "operation_id": "ListCampaigns",
+  "path": "/api/client/campaign",
+  "spec": "performance",
+  "tags": [
+   "Campaign"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-campaign/ListCampaignObjects.md",
+  "method": "GET",
+  "operation_id": "ListCampaignObjects",
+  "path": "/api/client/campaign/{campaignId}/objects",
+  "spec": "performance",
+  "tags": [
+   "Campaign"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-campaign/GetLimitsList.md",
+  "method": "GET",
+  "operation_id": "GetLimitsList",
+  "path": "/api/client/limits/list",
+  "spec": "performance",
+  "tags": [
+   "Campaign"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-campaign/ExternalCampaign_BidBySKU.md",
+  "method": "POST",
+  "operation_id": "ExternalCampaign_BidBySKU",
+  "path": "/api/client/min/sku",
+  "spec": "performance",
+  "tags": [
+   "Campaign"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-campaign/ExternalCampaign_ListProductsWithBonuses2.md",
+  "method": "GET",
+  "operation_id": "ExternalCampaign_ListProductsWithBonuses2",
+  "path": "/api/client/products_with_bonuses",
+  "spec": "performance",
+  "tags": [
+   "Campaign"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-statistics/SubmitRequest.md",
+  "method": "POST",
+  "operation_id": "SubmitRequest",
+  "path": "/api/client/statistics",
+  "spec": "performance",
+  "tags": [
+   "Statistics"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-statistics/VideoCampaignsSubmitRequest.md",
+  "method": "POST",
+  "operation_id": "VideoCampaignsSubmitRequest",
+  "path": "/api/client/statistics/video",
+  "spec": "performance",
+  "tags": [
+   "Statistics"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-statistics/AttributionSubmitRequest.md",
+  "method": "POST",
+  "operation_id": "AttributionSubmitRequest",
+  "path": "/api/client/statistics/attribution",
+  "spec": "performance",
+  "tags": [
+   "Statistics"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-statistics/StatisticsCheck.md",
+  "method": "GET",
+  "operation_id": "StatisticsCheck",
+  "path": "/api/client/statistics/{UUID}",
+  "spec": "performance",
+  "tags": [
+   "Statistics"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-statistics/ListReports.md",
+  "method": "GET",
+  "operation_id": "ListReports",
+  "path": "/api/client/statistics/list",
+  "spec": "performance",
+  "tags": [
+   "Statistics"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-statistics/ListReportsExternal.md",
+  "method": "GET",
+  "operation_id": "ListReportsExternal",
+  "path": "/api/client/statistics/externallist",
+  "spec": "performance",
+  "tags": [
+   "Statistics"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-statistics/DownloadStatistics.md",
+  "method": "GET",
+  "operation_id": "DownloadStatistics",
+  "path": "/api/client/statistics/report",
+  "spec": "performance",
+  "tags": [
+   "Statistics"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-statistics/MediaCampaignList.md",
+  "method": "GET",
+  "operation_id": "MediaCampaignList",
+  "path": "/api/client/statistics/campaign/media",
+  "spec": "performance",
+  "tags": [
+   "Statistics"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-statistics/ProductCampaignList.md",
+  "method": "GET",
+  "operation_id": "ProductCampaignList",
+  "path": "/api/client/statistics/campaign/product",
+  "spec": "performance",
+  "tags": [
+   "Statistics"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-statistics/GetCampaignExpense.md",
+  "method": "GET",
+  "operation_id": "GetCampaignExpense",
+  "path": "/api/client/statistics/expense",
+  "spec": "performance",
+  "tags": [
+   "Statistics"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-statistics/GetCampaignDailyStats.md",
+  "method": "GET",
+  "operation_id": "GetCampaignDailyStats",
+  "path": "/api/client/statistics/daily",
+  "spec": "performance",
+  "tags": [
+   "Statistics"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-statistics/SearchPromoOrdersReportSubmitRequest.md",
+  "method": "POST",
+  "operation_id": "SearchPromoOrdersReportSubmitRequest",
+  "path": "/api/client/statistic/orders/generate",
+  "spec": "performance",
+  "tags": [
+   "Statistics"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-statistics/SearchPromoProductsReportSubmitRequest.md",
+  "method": "POST",
+  "operation_id": "SearchPromoProductsReportSubmitRequest",
+  "path": "/api/client/statistic/products/generate",
+  "spec": "performance",
+  "tags": [
+   "Statistics"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-statistics/GenerateAllSkuPromoOrdersReport.md",
+  "method": "GET",
+  "operation_id": "GenerateAllSkuPromoOrdersReport",
+  "path": "/api/client/statistics/all_sku_promo/orders/generate",
+  "spec": "performance",
+  "tags": [
+   "Statistics"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-statistics/GenerateAllSkuPromoProductsReport.md",
+  "method": "GET",
+  "operation_id": "GenerateAllSkuPromoProductsReport",
+  "path": "/api/client/statistics/all_sku_promo/products/generate",
+  "spec": "performance",
+  "tags": [
+   "Statistics"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-statistics/ExternalStatistics_StatisticsPhrasesSubmitRequest2.md",
+  "method": "POST",
+  "operation_id": "ExternalStatistics_StatisticsPhrasesSubmitRequest2",
+  "path": "/api/client/statistics/phrases",
+  "spec": "performance",
+  "tags": [
+   "Statistics"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-statistics/SearchPromoProductsSKUStatistics2.md",
+  "method": "POST",
+  "operation_id": "SearchPromoProductsSKUStatistics2",
+  "path": "/api/client/statistics/products/sku",
+  "spec": "performance",
+  "tags": [
+   "Statistics"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-ad/CreateProductCampaignCPCV2.md",
+  "method": "POST",
+  "operation_id": "CreateProductCampaignCPCV2",
+  "path": "/api/client/campaign/cpc/v2/product",
+  "spec": "performance",
+  "tags": [
+   "Ad"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/performance-ad/CalculateDynamicBudget.md",
+  "method": "POST",
+  "operation_id": "CalculateDynamicBudget",
+  "path": "/external/api/dynamic_budget",
+  "spec": "performance",
+  "tags": [
+   "Ad"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-ad/ActivateCampaign.md",
+  "method": "POST",
+  "operation_id": "ActivateCampaign",
+  "path": "/api/client/campaign/{campaignId}/activate",
+  "spec": "performance",
+  "tags": [
+   "Ad",
+   "Edit"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-ad/DeactivateCampaign.md",
+  "method": "POST",
+  "operation_id": "DeactivateCampaign",
+  "path": "/api/client/campaign/{campaignId}/deactivate",
+  "spec": "performance",
+  "tags": [
+   "Ad",
+   "Edit"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-ad/PatchProductCampaign.md",
+  "method": "PATCH",
+  "operation_id": "PatchProductCampaign",
+  "path": "/api/client/campaign/{campaignId}",
+  "spec": "performance",
+  "tags": [
+   "Ad",
+   "Edit"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-product/AddProducts.md",
+  "method": "POST",
+  "operation_id": "AddProducts",
+  "path": "/api/client/campaign/{campaignId}/products",
+  "spec": "performance",
+  "tags": [
+   "Product"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-product/UpdateProducts.md",
+  "method": "PUT",
+  "operation_id": "UpdateProducts",
+  "path": "/api/client/campaign/{campaignId}/products",
+  "spec": "performance",
+  "tags": [
+   "Product"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-product/GetProductsV2.md",
+  "method": "GET",
+  "operation_id": "GetProductsV2",
+  "path": "/api/client/campaign/{campaignId}/v2/products",
+  "spec": "performance",
+  "tags": [
+   "Product"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-product/DeleteProducts.md",
+  "method": "POST",
+  "operation_id": "DeleteProducts",
+  "path": "/api/client/campaign/{campaignId}/products/delete",
+  "spec": "performance",
+  "tags": [
+   "Product"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-product/GetProductsCompetitiveBids.md",
+  "method": "GET",
+  "operation_id": "GetProductsCompetitiveBids",
+  "path": "/api/client/campaign/{campaignId}/products/bids/competitive",
+  "spec": "performance",
+  "tags": [
+   "Product"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-search-promo/ExternalCampaign_ListSearchPromoProductsV2.md",
+  "method": "POST",
+  "operation_id": "ExternalCampaign_ListSearchPromoProductsV2",
+  "path": "/api/client/campaign/search_promo/v2/products",
+  "spec": "performance",
+  "tags": [
+   "Search-Promo"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/performance-search-promo/ExternalCampaign_GetProductsRecommendedBids.md",
+  "method": "POST",
+  "operation_id": "ExternalCampaign_GetProductsRecommendedBids",
+  "path": "/api/client/search_promo/bids/recommendation",
+  "spec": "performance",
+  "tags": [
+   "Search-Promo"
+  ]
+ },
+ {
+  "deprecated": true,
+  "file": "endpoints/performance-search-promo/ExternalCampaign_SetSearchPromoBidsV2.md",
+  "method": "POST",
+  "operation_id": "ExternalCampaign_SetSearchPromoBidsV2",
+  "path": "/api/client/campaign/search_promo/v2/bids/set",
+  "spec": "performance",
+  "tags": [
+   "Search-Promo"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-search-promo/ExternalCampaign_GetCPOMinBids.md",
+  "method": "POST",
+  "operation_id": "ExternalCampaign_GetCPOMinBids",
+  "path": "/api/client/search_promo/get_cpo_min_bids",
+  "spec": "performance",
+  "tags": [
+   "Search-Promo"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-search-promo/ExternalCampaign_BatchEnableProducts.md",
+  "method": "POST",
+  "operation_id": "ExternalCampaign_BatchEnableProducts",
+  "path": "/api/client/search_promo/product/enable",
+  "spec": "performance",
+  "tags": [
+   "Search-Promo"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-search-promo/ExternalCampaign_BatchDisableProducts.md",
+  "method": "POST",
+  "operation_id": "ExternalCampaign_BatchDisableProducts",
+  "path": "/api/client/search_promo/product/disable",
+  "spec": "performance",
+  "tags": [
+   "Search-Promo"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-search-promo/ExternalCampaign_DeleteSearchPromoBidsV2.md",
+  "method": "POST",
+  "operation_id": "ExternalCampaign_DeleteSearchPromoBidsV2",
+  "path": "/api/client/campaign/search_promo/v2/bids/delete",
+  "spec": "performance",
+  "tags": [
+   "Search-Promo"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-search-promo/ActivateAllSkuPromoCampaign.md",
+  "method": "GET",
+  "operation_id": "ActivateAllSkuPromoCampaign",
+  "path": "/api/client/campaign/all_sku_promo/activate",
+  "spec": "performance",
+  "tags": [
+   "Search-Promo"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-search-promo/DeactivateAllSkuPromoCampaign.md",
+  "method": "GET",
+  "operation_id": "DeactivateAllSkuPromoCampaign",
+  "path": "/api/client/campaign/all_sku_promo/deactivate",
+  "spec": "performance",
+  "tags": [
+   "Search-Promo"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-search-promo/SetAllSkuPromoCampaignBid2.md",
+  "method": "GET",
+  "operation_id": "SetAllSkuPromoCampaignBid2",
+  "path": "/api/client/campaign/all_sku_promo/set_bid",
+  "spec": "performance",
+  "tags": [
+   "Search-Promo"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-search-promo/ExternalCampaign_BatchEnableCarrots4.md",
+  "method": "POST",
+  "operation_id": "ExternalCampaign_BatchEnableCarrots4",
+  "path": "/api/client/campaign/search_promo/carrots/enable",
+  "spec": "performance",
+  "tags": [
+   "Search-Promo"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-search-promo/ExternalCampaign_BatchDisableCarrots4.md",
+  "method": "POST",
+  "operation_id": "ExternalCampaign_BatchDisableCarrots4",
+  "path": "/api/client/campaign/search_promo/carrots/disable",
+  "spec": "performance",
+  "tags": [
+   "Search-Promo"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-vendor/VendorStatisticsSubmitRequest.md",
+  "method": "POST",
+  "operation_id": "VendorStatisticsSubmitRequest",
+  "path": "/api/client/vendors/statistics",
+  "spec": "performance",
+  "tags": [
+   "Vendor"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-vendor/VendorStatisticsListReports.md",
+  "method": "GET",
+  "operation_id": "VendorStatisticsListReports",
+  "path": "/api/client/vendors/statistics/list",
+  "spec": "performance",
+  "tags": [
+   "Vendor"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-vendor/VendorStatisticsCheck.md",
+  "method": "GET",
+  "operation_id": "VendorStatisticsCheck",
+  "path": "/api/client/vendors/statistics/{UUID}",
+  "spec": "performance",
+  "tags": [
+   "Vendor"
+  ]
+ },
+ {
+  "deprecated": false,
+  "file": "endpoints/performance-vendor/GetVendorTag.md",
+  "method": "GET",
+  "operation_id": "GetVendorTag",
+  "path": "/api/client/organisation/vendor_tag",
+  "spec": "performance",
+  "tags": [
+   "Vendor"
+  ]
+ }
+]

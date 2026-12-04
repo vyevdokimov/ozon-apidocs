@@ -4,18 +4,18 @@ path: /v1/finance/cash-flow-statement/list
 method: POST
 operation_id: FinanceAPI_FinanceCashFlowStatementList
 tags: [ReportAPI]
-deprecated: false
+deprecated: true
 ---
 
 # POST /v1/finance/cash-flow-statement/list
 
 **operationId:** `FinanceAPI_FinanceCashFlowStatementList`  
 **Теги:** ReportAPI  
-**Статус:** актуален
+**Статус:** устарел (deprecated)
 
 **Финансовый отчёт**
 
-Метод для получения финансового отчёта за периоды с 01 по 15 и с 16 по 31. Запросить отчёт за отдельные дни не получится. Соответствует разделу **Финансы → Баланс → Доходы и расходы** в личном кабинете.
+3 февраля 2027 года метод будет отключён. Переключитесь на /v1/finance/balance . Метод для получения финансового отчёта за периоды с 01 по 15 и с 16 по 31. Запросить отчёт за отдельные дни не получится. Соответствует разделу **Финансы → Баланс → Доходы и расходы** в личном кабинете.
 
 ## Параметры
 

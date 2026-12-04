@@ -61,7 +61,7 @@ deprecated: false
 | postings[].products | array<posting.v1.PostingFbpListResponse.Postings.Products> |  | Список товаров в отправлении. |
 | postings[].products | array<posting.v1.PostingFbpListResponse.Postings.Products> |  | Список товаров в отправлении. |
 | postings[].provider_id | integer (int64) |  | Идентификатор службы доставки. |
-| postings[].status | string |  | Статус отправления. |
+| postings[].status | string |  | Статус отправления: - `acceptance_in_progress` — идёт приёмка; - `arbitration` — арбитраж; - `awaiting_approve` — ожидает подтверждения; - `awaiting_deliver` — ожидает отгрузки; - `awaiting_packaging` — ожидает упаковки; - `awaiting_registration` — ожидает регистрации; - `cancelled` — отменено; - `client_arbitration` — клиентский арбитраж доставки; - `delivered` — доставлено; - `delivering` — доставляется; - `driver_pickup` — у водителя; - `not_accepted` — не принято на сортировочном центре. |
 
 ### 400 — Неверный параметр
 

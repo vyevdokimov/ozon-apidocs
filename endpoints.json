@@ -2398,7 +2398,7 @@
   ]
  },
  {
-  "deprecated": true,
+  "deprecated": false,
   "file": "endpoints/seller-fbs/PostingAPI_PostingFBSPackageLabel.md",
   "method": "POST",
   "operation_id": "PostingAPI_PostingFBSPackageLabel",
@@ -2894,6 +2894,17 @@
  },
  {
   "deprecated": false,
+  "file": "endpoints/seller-reportapi/GetFinanceBalanceV1.md",
+  "method": "POST",
+  "operation_id": "GetFinanceBalanceV1",
+  "path": "/v1/finance/balance",
+  "spec": "seller",
+  "tags": [
+   "ReportAPI"
+  ]
+ },
+ {
+  "deprecated": true,
   "file": "endpoints/seller-reportapi/FinanceAPI_FinanceCashFlowStatementList.md",
   "method": "POST",
   "operation_id": "FinanceAPI_FinanceCashFlowStatementList",
@@ -2970,7 +2981,7 @@
   ]
  },
  {
-  "deprecated": false,
+  "deprecated": true,
   "file": "endpoints/seller-analyticsapi/AnalyticsAPI_AnalyticsGetStockOnWarehousesV2.md",
   "method": "POST",
   "operation_id": "AnalyticsAPI_AnalyticsGetStockOnWarehousesV2",
@@ -3514,17 +3525,6 @@
   "method": "POST",
   "operation_id": "ProductAPI_GetProductStairwayDiscountByQuantity",
   "path": "/v1/product/stairway-discount/by-quantity/get",
-  "spec": "seller",
-  "tags": [
-   "BetaMethod"
-  ]
- },
- {
-  "deprecated": false,
-  "file": "endpoints/seller-betamethod/GetFinanceBalanceV1.md",
-  "method": "POST",
-  "operation_id": "GetFinanceBalanceV1",
-  "path": "/v1/finance/balance",
   "spec": "seller",
   "tags": [
    "BetaMethod"

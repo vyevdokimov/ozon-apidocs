@@ -4,18 +4,18 @@ path: /v2/analytics/stock_on_warehouses
 method: POST
 operation_id: AnalyticsAPI_AnalyticsGetStockOnWarehousesV2
 tags: [AnalyticsAPI]
-deprecated: false
+deprecated: true
 ---
 
 # POST /v2/analytics/stock_on_warehouses
 
 **operationId:** `AnalyticsAPI_AnalyticsGetStockOnWarehousesV2`  
 **Теги:** AnalyticsAPI  
-**Статус:** актуален
+**Статус:** устарел (deprecated)
 
 **Отчёт по остаткам и товарам**
 
-В будущем метод будет отключён. Переключитесь на /v1/analytics/stocks . Метод для получения отчёта по остаткам и товарам в перемещении по складам Ozon. Отличается от отчёта в разделе Аналитика → Отчёты → Отчёт по остаткам и товарам в пути на склады Ozon в личном кабинете.
+28 декабря 2026 года отключим метод. Переключитесь на /v1/analytics/stocks . Метод для получения отчёта по остаткам и товарам в перемещении по складам Ozon. Отличается от отчёта в разделе Аналитика → Отчёты → Отчёт по остаткам и товарам в пути на склады Ozon в личном кабинете.
 
 ## Параметры
 

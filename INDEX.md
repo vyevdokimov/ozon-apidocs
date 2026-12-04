@@ -107,7 +107,8 @@
 | POST | `/v1/draft/direct/create` | [DraftDirectCreate](endpoints/seller-fbosupplyrequest/DraftDirectCreate.md) |
 | POST | `/v1/draft/multi-cluster/create` | [DraftMultiClusterCreate](endpoints/seller-fbosupplyrequest/DraftMultiClusterCreate.md) |
 | POST | `/v1/fbs/posting/product/exemplar/update` | [PostingAPI_FbsPostingProductExemplarUpdate](endpoints/seller-fbs-rfbsmarks/PostingAPI_FbsPostingProductExemplarUpdate.md) |
-| POST | `/v1/finance/cash-flow-statement/list` | [FinanceAPI_FinanceCashFlowStatementList](endpoints/seller-reportapi/FinanceAPI_FinanceCashFlowStatementList.md) |
+| POST | `/v1/finance/balance` | [GetFinanceBalanceV1](endpoints/seller-reportapi/GetFinanceBalanceV1.md) |
+| POST | `/v1/finance/cash-flow-statement/list` ⚠️ | [FinanceAPI_FinanceCashFlowStatementList](endpoints/seller-reportapi/FinanceAPI_FinanceCashFlowStatementList.md) |
 | POST | `/v1/finance/compensation` | [ReportAPI_GetCompensationReport](endpoints/seller-financeapi/ReportAPI_GetCompensationReport.md) |
 | POST | `/v1/finance/decompensation` | [ReportAPI_GetDecompensationReport](endpoints/seller-financeapi/ReportAPI_GetDecompensationReport.md) |
 | POST | `/v1/finance/document-b2b-sales` | [ReportAPI_CreateDocumentB2BSalesReport](endpoints/seller-financeapi/ReportAPI_CreateDocumentB2BSalesReport.md) |
@@ -304,7 +305,7 @@
 | POST | `/v2/actions/candidates` | [ActionsCandidates](endpoints/seller-promos/ActionsCandidates.md) |
 | POST | `/v2/actions/products` | [ActionsProducts](endpoints/seller-promos/ActionsProducts.md) |
 | POST | `/v2/actions/products/deactivate` | [ActionsProductsDeactivate](endpoints/seller-promos/ActionsProductsDeactivate.md) |
-| POST | `/v2/analytics/stock_on_warehouses` | [AnalyticsAPI_AnalyticsGetStockOnWarehousesV2](endpoints/seller-analyticsapi/AnalyticsAPI_AnalyticsGetStockOnWarehousesV2.md) |
+| POST | `/v2/analytics/stock_on_warehouses` ⚠️ | [AnalyticsAPI_AnalyticsGetStockOnWarehousesV2](endpoints/seller-analyticsapi/AnalyticsAPI_AnalyticsGetStockOnWarehousesV2.md) |
 | POST | `/v2/cargoes/create/info` | [CargoesCreateInfoV2](endpoints/seller-fbosupplyrequest/CargoesCreateInfoV2.md) |
 | POST | `/v2/cargoes/delete` | [CargoesDeleteV2](endpoints/seller-fbosupplyrequest/CargoesDeleteV2.md) |
 | POST | `/v2/cargoes/delete/status` | [CargoesDeleteStatusV2](endpoints/seller-fbosupplyrequest/CargoesDeleteStatusV2.md) |
@@ -344,7 +345,7 @@
 | POST | `/v2/posting/fbs/digital/act/check-status` ⚠️ | [PostingAPI_PostingFBSDigitalActCheckStatus](endpoints/seller-deliveryfbs/PostingAPI_PostingFBSDigitalActCheckStatus.md) |
 | POST | `/v2/posting/fbs/digital/act/get-pdf` ⚠️ | [PostingAPI_PostingFBSGetDigitalAct](endpoints/seller-deliveryfbs/PostingAPI_PostingFBSGetDigitalAct.md) |
 | POST | `/v2/posting/fbs/get-by-barcode` | [PostingAPI_GetFbsPostingByBarcode](endpoints/seller-fbs/PostingAPI_GetFbsPostingByBarcode.md) |
-| POST | `/v2/posting/fbs/package-label` ⚠️ | [PostingAPI_PostingFBSPackageLabel](endpoints/seller-fbs/PostingAPI_PostingFBSPackageLabel.md) |
+| POST | `/v2/posting/fbs/package-label` | [PostingAPI_PostingFBSPackageLabel](endpoints/seller-fbs/PostingAPI_PostingFBSPackageLabel.md) |
 | POST | `/v2/posting/fbs/package-label/create` ⚠️ | [PostingAPI_CreateLabelBatchV2](endpoints/seller-fbs/PostingAPI_CreateLabelBatchV2.md) |
 | POST | `/v2/posting/fbs/package-label/get` | [PostingFbsPackageLabelGet](endpoints/seller-fbs/PostingFbsPackageLabelGet.md) |
 | POST | `/v2/posting/fbs/product/cancel` | [PostingAPI_CancelFbsPostingProduct](endpoints/seller-fbs/PostingAPI_CancelFbsPostingProduct.md) |
@@ -477,7 +478,6 @@
 | POST | `/v1/finance/accrual/by-day` | [GetFinanceAccrualByDay](endpoints/seller-betamethod/GetFinanceAccrualByDay.md) |
 | POST | `/v1/finance/accrual/postings` | [GetFinanceAccrualPostings](endpoints/seller-betamethod/GetFinanceAccrualPostings.md) |
 | POST | `/v1/finance/accrual/types` | [GetFinanceAccrualTypes](endpoints/seller-betamethod/GetFinanceAccrualTypes.md) |
-| POST | `/v1/finance/balance` | [GetFinanceBalanceV1](endpoints/seller-betamethod/GetFinanceBalanceV1.md) |
 | POST | `/v1/posting/fbp/get` | [GetFbpPosting](endpoints/seller-betamethod/GetFbpPosting.md) |
 | POST | `/v1/posting/fbp/list` | [PostingFbpList](endpoints/seller-deliveryfbp/PostingFbpList.md) |
 | POST | `/v1/product/marking/gtin/add` | [ProductMarketingGtinAdd](endpoints/seller-productmarking/ProductMarketingGtinAdd.md) |

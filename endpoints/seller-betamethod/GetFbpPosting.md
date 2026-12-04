@@ -63,8 +63,8 @@ deprecated: false
 | posting.products[].quantity | integer (int32) |  | Количество товара. |
 | posting.products[].sku | integer (int64) |  | Идентификатор товара в системе Ozon — SKU. |
 | posting.products[].weight_max | number (double) |  | Максимальный вес экземпляра. |
-| posting.status | integer (int64) |  | Статус отправления. |
-| posting.substatus | string |  | Подстатус отправления. |
+| posting.status | string |  | Статус отправления: - `acceptance_in_progress` — идёт приёмка; - `arbitration` — арбитраж; - `awaiting_approve` — ожидает подтверждения; - `awaiting_deliver` — ожидает отгрузки; - `awaiting_packaging` — ожидает упаковки; - `awaiting_registration` — ожидает регистрации; - `cancelled` — отменено; - `client_arbitration` — клиентский арбитраж доставки; - `delivered` — доставлено; - `delivering` — доставляется; - `driver_pickup` — у водителя; - `not_accepted` — не принято на сортировочном центре. |
+| posting.substatus | string |  | Подстатус отправления: - `posting_acceptance_in_progress` — идёт приёмка; - `posting_in_arbitration` — арбитраж; - `posting_created` — создано; - `posting_in_carriage` — в перевозке; - `posting_not_in_carriage` — не добавлено в перевозку; - `posting_registered` — зарегистрировано; - `posting_transferring_to_delivery`, если `status = awaiting_deliver` — передаётся в доставку; - `posting_transferring_to_delivery`, если `status = awaiting_registration` — передаётся курьеру; - `posting_awaiting_passport_data` — ожидает паспортных данных; - `posting_awaiting_registration` — ожидает регистрации; - … |
 | posting.tpl_provider_id | integer (int64) |  | Идентификатор провайдера доставки. |
 
 ### default — Ошибка

@@ -19,8 +19,8 @@ deprecated: false
 
 | Имя | В | Тип | Обяз. | Описание |
 |---|---|---|---|---|
-| — |  | object |  |  |
-| — |  | object |  |  |
+| Client-Id | header | string | да | Идентификатор клиента. |
+| Api-Key | header | string | да | API-ключ. |
 
 ## Тело запроса
 

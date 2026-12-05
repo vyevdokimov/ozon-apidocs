@@ -29,12 +29,12 @@ deprecated: false
 |---|---|---|---|
 | buyer_phone | string |  | Номер телефона покупателя. |
 | delivery_schema | object (v2DeliveryCheckoutRequestV2DeliverySchemaEnum) |  |  |
-| delivery_type.courier.coordinates.latitude | number (double) |  | Широта. |
-| delivery_type.courier.coordinates.longitude | number (double) |  | Долгота. |
+| delivery_type.courier.coordinates.latitude | number (double) | да | Широта. Не может быть равна нулю. |
+| delivery_type.courier.coordinates.longitude | number (double) | да | Долгота. Не может быть равна нулю. |
 | delivery_type.pick_up.map_point_id | integer (int64) |  | Идентификатор пункта самовывоза. |
-| items | array<v1DeliveryCheckoutRequestItem> |  | Информация о товарах. |
+| items | array<v1DeliveryCheckoutRequestItem> | да | Информация о товарах. |
 | items[].offer_id | string |  | Идентификатор товара в системе продавца — артикул. |
-| items[].quantity | integer (int64) |  | Количество товара. |
+| items[].quantity | integer (int64) | да | Количество товара. |
 | items[].sku | integer (int64) |  | Идентификатор товара в системе Ozon — SKU. |
 
 ## Ответы

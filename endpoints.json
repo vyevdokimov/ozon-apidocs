@@ -5280,7 +5280,7 @@
   ]
  },
  {
-  "deprecated": true,
+  "deprecated": false,
   "file": "endpoints/seller-deliveryapi/DeliveryCheck.md",
   "method": "POST",
   "operation_id": "DeliveryCheck",

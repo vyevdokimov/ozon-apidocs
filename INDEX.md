@@ -12,7 +12,7 @@
 | POST | `/v1/cancel-reason/list` | [CancelReasonList](endpoints/seller-cancelreasonapi/CancelReasonList.md) |
 | POST | `/v1/cancel-reason/list-by-order` | [CancelReasonListByOrder](endpoints/seller-cancelreasonapi/CancelReasonListByOrder.md) |
 | POST | `/v1/cancel-reason/list-by-posting` | [CancelReasonAPI_CancelReasonListByPosting](endpoints/seller-cancelreasonapi/CancelReasonAPI_CancelReasonListByPosting.md) |
-| POST | `/v1/delivery/check` ⚠️ | [DeliveryCheck](endpoints/seller-deliveryapi/DeliveryCheck.md) |
+| POST | `/v1/delivery/check` | [DeliveryCheck](endpoints/seller-deliveryapi/DeliveryCheck.md) |
 | POST | `/v1/delivery/map` | [DeliveryMap](endpoints/seller-deliveryapi/DeliveryMap.md) |
 | POST | `/v1/delivery/point/info` | [DeliveryPointInfo](endpoints/seller-deliveryapi/DeliveryPointInfo.md) |
 | POST | `/v1/delivery/point/list` | [DeliveryAPI_DeliveryPointList](endpoints/seller-deliveryapi/DeliveryAPI_DeliveryPointList.md) |

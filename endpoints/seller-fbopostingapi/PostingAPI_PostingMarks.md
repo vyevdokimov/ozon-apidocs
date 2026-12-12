@@ -38,7 +38,7 @@ deprecated: false
 | invalid_postings | array<string> |  | Список неверных идентификаторов отправлений. |
 | issued_exemplars | array<PostingMarksResponseIssuedExemplar> |  | Список выданных покупателям экземпляров товаров. |
 | issued_exemplars[].exemplar_id | integer (int64) |  | Идентификатор экземпляра. |
-| issued_exemplars[].mandatory_marks | array<string> |  | Cписок маркировок выданных покупателям экземпляров. |
+| issued_exemplars[].mandatory_marks | array<string> |  | Список маркировок выданных покупателям экземпляров. |
 | issued_exemplars[].posting_number | string |  | Идентификатор отправления. |
 | issued_exemplars[].sku | integer (int64) |  | Идентификатор товара в системе Ozon — SKU. |
 | non_issued_exemplars | array<PostingMarksResponseNonIssuedExemplar> |  | Список не выданных покупателям экземпляров товаров. |

@@ -41,7 +41,7 @@ deprecated: false
 
 | Поле | Тип | Обяз. | Описание |
 |---|---|---|---|
-| counter | integer (int64) |  | Cчётчик заявок в статусе `ON_APPROVAL`. |
+| counter | integer (int64) |  | Счётчик заявок в статусе `ON_APPROVAL`. |
 | last_id | integer (int64) |  | Идентификатор последнего значения на странице. Чтобы получить следующие значения, передайте полученное значение в следующем запросе в параметре `last_id`. |
 | result | array<GetConditionalCancellationListV2ResponseResult> |  | Информация о заявках на отмену. |
 | result[].approve_comment | string |  | Комментарий, оставленный при подтверждении или отклонении заявки на отмену. |

@@ -60,7 +60,7 @@ deprecated: false
 | delivery_methods[].tpl_dropoff_point.code | string |  | Код drop-off пункта в системе транспортной компании. |
 | delivery_methods[].tpl_dropoff_point.name | string |  | Название drop-off пункта. |
 | delivery_methods[].tpl_integration_type | string |  | Тип интеграции со службой доставки: - `aggregator` — доставка внешней службой, Ozon регистрирует заказ; - `3pl_tracking` — доставка внешней службой, продавец регистрирует заказ; - `non_integrated` — доставка силами продавца; - `hybrid` — гибридная интеграция. |
-| delivery_methods[].updated_at | string (date-time) |  | Дата и время последнего обновления метода метода доставки. |
+| delivery_methods[].updated_at | string (date-time) |  | Дата и время последнего обновления метода доставки. |
 | delivery_methods[].warehouse_id | integer (int64) |  | Идентификатор склада. |
 
 ### 400 — Неверный параметр

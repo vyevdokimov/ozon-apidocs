@@ -57,7 +57,7 @@ deprecated: false
 | warehouses[].first_mile.timeslot_id | integer (int64) |  | Идентификатор таймслота. |
 | warehouses[].first_mile.timeslot_to | string |  | Время окончания таймслота. |
 | warehouses[].first_mile.type | object (FirstMileTypeEnum) |  |  |
-| warehouses[].has_entrusted_acceptance | boolean |  | Признак подключения доверительной приемки. |
+| warehouses[].has_entrusted_acceptance | boolean |  | Признак подключения доверительной приёмки. |
 | warehouses[].has_postings_limit | boolean |  | Признак наличия лимита минимального количества заказов. `true`, если лимит есть. |
 | warehouses[].is_auto_assembly | boolean |  | Признак включённой автосборки. |
 | warehouses[].is_comfort | boolean |  | Признак доставки comfort. Время доставки до покупателя от 60 минут. |

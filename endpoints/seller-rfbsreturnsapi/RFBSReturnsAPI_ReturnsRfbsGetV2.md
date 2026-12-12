@@ -49,7 +49,7 @@ deprecated: false
 | returns.posting_number | string |  | Номер отправления. |
 | returns.product.name | string |  | Название товара. |
 | returns.product.offer_id | string |  | Идентификатор товара в системе продавца — артикул. |
-| returns.product.currency_code | string |  | Валюта ваших цен. Cовпадает с валютой, которая установлена в настройках личного кабинета. Возможные значения: - `RUB` — российский рубль, - `BYN` — белорусский рубль, - `KZT` — тенге, - `EUR` — евро, - `USD` — доллар США, - `CNY` — юань. |
+| returns.product.currency_code | string |  | Валюта ваших цен. Совпадает с валютой, которая установлена в настройках личного кабинета. Возможные значения: - `RUB` — российский рубль, - `BYN` — белорусский рубль, - `KZT` — тенге, - `EUR` — евро, - `USD` — доллар США, - `CNY` — юань. |
 | returns.product.price | integer (int32) |  | Цена товара. |
 | returns.product.sku | integer (int64) |  | Идентификатор товара в системе Ozon — SKU. |
 | returns.rejection_comment | string |  | Комментарий об отклонении заявки. |

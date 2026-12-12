@@ -52,7 +52,7 @@ deprecated: false
 | cashflows.sales.fee.value | number (double) |  | Сумма. |
 | cashflows.services | array<GetFinanceBalanceV1ResponseService> |  | Начисления за другие услуги. |
 | cashflows.services[].amount | object (v1GetFinanceBalanceV1ResponseServicesMoney) |  |  |
-| cashflows.services[].name | string |  | Cистемное название услуги. |
+| cashflows.services[].name | string |  | Системное название услуги. |
 | total.accrued.currency_code | string |  | Валюта. |
 | total.accrued.value | number (double) |  | Сумма. |
 | total.closing_balance.currency_code | string |  | Валюта. |

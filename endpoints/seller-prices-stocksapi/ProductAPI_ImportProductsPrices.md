@@ -58,7 +58,7 @@ deprecated: false
 | result[].errors | array<productImportProductsPricesResponseError> |  | Массив ошибок, которые возникли при обработке запроса. |
 | result[].offer_id | string |  | Идентификатор товара в системе продавца — артикул. |
 | result[].product_id | integer (int64) |  | Идентификатор товара в системе Ozon — `product_id`. |
-| result[].updated | boolean |  | Если информации о товаре успешно обновлена — `true`. |
+| result[].updated | boolean |  | Если информация о товаре успешно обновлена — `true`. |
 
 ### 400 — Неверный параметр
 

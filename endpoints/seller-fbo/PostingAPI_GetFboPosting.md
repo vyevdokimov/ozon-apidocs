@@ -75,7 +75,7 @@ deprecated: false
 | result.products[].digital_codes | array<string> |  | Коды активации для услуг и цифровых товаров. |
 | result.products[].name | string |  | Название товара. |
 | result.products[].offer_id | string |  | Идентификатор товара в системе продавца — артикул. |
-| result.products[].currency_code | string |  | Валюта ваших цен. Cовпадает с валютой, которая установлена в настройках личного кабинета. Возможные значения: - `RUB` — российский рубль, - `BYN` — белорусский рубль, - `KZT` — тенге, - `EUR` — евро, - `USD` — доллар США, - `CNY` — юань. |
+| result.products[].currency_code | string |  | Валюта ваших цен. Совпадает с валютой, которая установлена в настройках личного кабинета. Возможные значения: - `RUB` — российский рубль, - `BYN` — белорусский рубль, - `KZT` — тенге, - `EUR` — евро, - `USD` — доллар США, - `CNY` — юань. |
 | result.products[].price | string |  | Цена товара. |
 | result.products[].is_marketplace_buyout | boolean |  | `true`, если Ozon выкупил товар. [Подробнее о выкупе товаров в Базе знаний продавца](https://seller-edu.ozon.ru/commissions-tariffs/commissions-tariffs-ozon/prodaji-tovarov-v-eaes-i-drugie-strany#какие-товары-выкупает-ozon) |
 | result.products[].quantity | integer (int64) |  | Количество товара в отправлении. |

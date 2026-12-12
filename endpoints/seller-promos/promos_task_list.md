@@ -70,7 +70,7 @@ deprecated: false
 | result[].approved_quantity_max | integer (uint64) |  | Максимальное одобренное количество товаров. |
 | result[].requested_quantity_min | integer (uint64) |  | Запрошенное минимальное количество товаров. |
 | result[].requested_quantity_max | integer (uint64) |  | Запрошенное максимальное количество товаров. |
-| result[].requested_price_with_fee | number (double) |  | Цена по заявке c региональной наценкой. |
+| result[].requested_price_with_fee | number (double) |  | Цена по заявке с региональной наценкой. |
 | result[].approved_price_with_fee | number (double) |  | Одобренная цена с региональной наценкой. |
 | result[].approved_price_fee_percent | number (double) |  | Региональная наценка в процентах. |
 

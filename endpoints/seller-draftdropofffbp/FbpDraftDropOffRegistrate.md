@@ -40,7 +40,7 @@ deprecated: false
 | Поле | Тип | Обяз. | Описание |
 |---|---|---|---|
 | error.bundle_errors | array<v1FbpDraftDropOffRegistrateResponseRegistrationErrorBundleError> |  | Ошибки провалидированного списка товаров. |
-| error.bundle_errors[].errors | array<v1BundleItemErrorEnum> |  | Ошибки: - `BUNDLE_ITEM_ERROR_UNSPECIFIED` — не определена; - `OUT_OF_ASSORTMENT` — товара нет в ассортименте поставки; - `INVALID` — неверный статус; - `INCOMPATIBLE_WAREHOUSE` — неверный идентификатор склада; - `INVALID_BARCODE` — штрихкод не указан; - `MULTIPLICITY`— количество товара не кратно упаковке; - `NO_PRICE` — цена не указана; - `BANNED` — товар заблокирован; - `ZERO_QUANTITY` — количество товара не может быть 0; - `QUANTITY_GREATER_THEN_MAX` — превышено максимальное количество товара для одного SKU; - `NO_SALES` — у товара нет продаж больше 60 дней; - `SURPLUS` — товаров на складе… |
+| error.bundle_errors[].errors | array<v1BundleItemErrorEnum> |  | Ошибки: - `BUNDLE_ITEM_ERROR_UNSPECIFIED` — не определена; - `OUT_OF_ASSORTMENT` — товара нет в ассортименте поставки; - `INVALID` — неверный статус; - `INCOMPATIBLE_WAREHOUSE` — неверный идентификатор склада; - `INVALID_BARCODE` — штрихкод не указан; - `MULTIPLICITY` — количество товара не кратно упаковке; - `NO_PRICE` — цена не указана; - `BANNED` — товар заблокирован; - `ZERO_QUANTITY` — количество товара не может быть 0; - `QUANTITY_GREATER_THEN_MAX` — превышено максимальное количество товара для одного SKU; - `NO_SALES` — у товара нет продаж больше 60 дней; - `SURPLUS` — товаров на склад… |
 | error.bundle_errors[].sku | integer (int64) |  | Идентификатор товара в системе Ozon — SKU. |
 | error.order_error | object (v1OrderErrorTypeEnum) |  |  |
 | is_error | boolean |  | `true`, если есть ошибка. |

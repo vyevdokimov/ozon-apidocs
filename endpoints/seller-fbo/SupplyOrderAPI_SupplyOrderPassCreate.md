@@ -40,8 +40,8 @@ deprecated: false
 
 | Поле | Тип | Обяз. | Описание |
 |---|---|---|---|
-| error_reasons | array<v1SetVehicleError> |  | Причина ошибки: - `UNSPECIFIED` — статус заявки не указан; - `INVALID_ORDER_STATE` — неверный статус заявки; - `VEHICLE_NOT_REQUIRED` — указывать данные автомобиля необязательно; - `ORDER_NOT_BELONG_CONTRACTOR` — заявка создана другим юридическом лицом, работать с ней не получится; - `ORDER_NOT_BELONG_COMPANY` — заявка не принадлежит вашему кабинету, работать с ней не получится. |
-| error_reasons | array<v1SetVehicleError> |  | Причина ошибки: - `UNSPECIFIED` — статус заявки не указан; - `INVALID_ORDER_STATE` — неверный статус заявки; - `VEHICLE_NOT_REQUIRED` — указывать данные автомобиля необязательно; - `ORDER_NOT_BELONG_CONTRACTOR` — заявка создана другим юридическом лицом, работать с ней не получится; - `ORDER_NOT_BELONG_COMPANY` — заявка не принадлежит вашему кабинету, работать с ней не получится. |
+| error_reasons | array<v1SetVehicleError> |  | Причина ошибки: - `UNSPECIFIED` — статус заявки не указан; - `INVALID_ORDER_STATE` — неверный статус заявки; - `VEHICLE_NOT_REQUIRED` — указывать данные автомобиля необязательно; - `ORDER_NOT_BELONG_CONTRACTOR` — заявка создана другим юридическим лицом, работать с ней не получится; - `ORDER_NOT_BELONG_COMPANY` — заявка не принадлежит вашему кабинету, работать с ней не получится. |
+| error_reasons | array<v1SetVehicleError> |  | Причина ошибки: - `UNSPECIFIED` — статус заявки не указан; - `INVALID_ORDER_STATE` — неверный статус заявки; - `VEHICLE_NOT_REQUIRED` — указывать данные автомобиля необязательно; - `ORDER_NOT_BELONG_CONTRACTOR` — заявка создана другим юридическим лицом, работать с ней не получится; - `ORDER_NOT_BELONG_COMPANY` — заявка не принадлежит вашему кабинету, работать с ней не получится. |
 | operation_id | string |  | Идентификатор операции. |
 
 ### default — Ошибка

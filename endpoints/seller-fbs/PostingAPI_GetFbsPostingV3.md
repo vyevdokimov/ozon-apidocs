@@ -36,7 +36,7 @@ deprecated: false
 | with.financial_data | boolean |  | Добавить в ответ финансовые данные. |
 | with.legal_info | boolean |  | Добавить в ответ юридическую информацию. |
 | with.product_exemplars | boolean |  | Добавить в ответ данные о продуктах и их экземплярах. |
-| with.related_postings | boolean |  | Добавить в ответ номера связанных отправлений. Связанные отправления — те, на которое было разделено родительское отправление при сборке. |
+| with.related_postings | boolean |  | Добавить в ответ номера связанных отправлений. Связанные отправления — те, на которые было разделено родительское отправление при сборке. |
 | with.translit | boolean |  | Выполнить транслитерацию возвращаемых значений. |
 
 ## Ответы
@@ -71,7 +71,7 @@ deprecated: false
 | result.cancellation.cancel_reason | string |  | Причина отмены. |
 | result.cancellation.cancel_reason_id | integer (int64) |  | Идентификатор причины отмены отправления. |
 | result.cancellation.cancellation_initiator | string |  | Инициатор отмены: - `Продавец`, - `Клиент` или `покупатель`, - `Ozon`, - `Система`, - `Служба доставки`. |
-| result.cancellation.cancellation_type | string |  | Тип отмены отправления: - `seller` — отменено продавцом; - `client` или `customer` — отменено покупателем; - `ozon` — отменено Ozon; - `system`— отменено системой; - `delivery` — отменено службой доставки. |
+| result.cancellation.cancellation_type | string |  | Тип отмены отправления: - `seller` — отменено продавцом; - `client` или `customer` — отменено покупателем; - `ozon` — отменено Ozon; - `system` — отменено системой; - `delivery` — отменено службой доставки. |
 | result.cancellation.cancelled_after_ship | boolean |  | Если отмена произошла после сборки отправления — `true`. |
 | result.courier.car_model | string |  | Модель автомобиля. |
 | result.courier.car_number | string |  | Номер автомобиля. |

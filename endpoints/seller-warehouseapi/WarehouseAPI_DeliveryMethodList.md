@@ -53,7 +53,7 @@ deprecated: false
 | result[].sla_cut_in | integer (int64) |  | Минимальное время на сборку заказа в минутах в соответствии с настройками склада. |
 | result[].status | string |  | Статус метода доставки: - `NEW` — создан, - `EDITED` — редактируется, - `ACTIVE` — активный, - `DISABLED` — неактивный. |
 | result[].template_id | integer (int64) |  | Идентификатор услуги по доставке заказа. |
-| result[].updated_at | string (date-time) |  | Дата и время последнего обновления метода метода доставки. |
+| result[].updated_at | string (date-time) |  | Дата и время последнего обновления метода доставки. |
 | result[].warehouse_id | integer (int64) |  | Идентификатор склада. |
 
 ### 400 — Неверный параметр

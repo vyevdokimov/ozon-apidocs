@@ -57,7 +57,7 @@ deprecated: false
 | returns[].id | integer (int64) |  | Идентификатор возврата. |
 | returns[].company_id | integer (int64) |  | Идентификатор продавца. |
 | returns[].return_reason_name | string |  | Причина возврата или отмены. |
-| returns[].type | string |  | Тип возврата: `Cancellation` - отмена (до вручения); `FullReturn` - полный отказ при вручении; `PartialReturn` - частичный отказ при вручении; `ClientReturn` - клиентский возврат (после вручения); `Unknown` - технический возврат. |
+| returns[].type | string |  | Тип возврата: `Cancellation` — отмена до вручения; `FullReturn` — полный отказ при вручении; `PartialReturn` — частичный отказ при вручении; `ClientReturn` — клиентский возврат после вручения; `Unknown` — технический возврат. |
 | returns[].schema | string |  | Схема возврата: `FBS`; `FBO`. |
 | returns[].order_id | integer (int64) |  | Идентификатор заказа. |
 | returns[].order_number | string |  | Номер заказа. |

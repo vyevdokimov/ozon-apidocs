@@ -39,14 +39,14 @@ deprecated: false
 | cashflows.returns.amount.currency_code | string |  | Валюта. |
 | cashflows.returns.amount.value | number (double) |  | Сумма. |
 | cashflows.returns.amount_details.partner_programs | object (v1GetFinanceBalanceV1ResponsePartnerMoney) |  |  |
-| cashflows.returns.amount_details.points_for_discounts | string |  | Баллы за скидки. |
+| cashflows.returns.amount_details.points_for_discounts | string |  | Баллы за скидки. Если период в запросе позже 1 декабря 2026 года, вернётся `null`. |
 | cashflows.returns.amount_details.revenue | object (v1GetFinanceBalanceV1ResponseRevenueMoney) |  |  |
 | cashflows.returns.fee.currency_code | string |  | Валюта. |
 | cashflows.returns.fee.value | number (double) |  | Сумма. |
 | cashflows.sales.amount.currency_code | string |  | Валюта. |
 | cashflows.sales.amount.value | number (double) |  | Сумма. |
 | cashflows.sales.amount_details.partner_programs | object (v1GetFinanceBalanceV1ResponsePartnerMoney) |  |  |
-| cashflows.sales.amount_details.points_for_discounts | string |  | Баллы за скидки. |
+| cashflows.sales.amount_details.points_for_discounts | string |  | Баллы за скидки. Если период в запросе позже 1 декабря 2026 года, вернётся `null`. |
 | cashflows.sales.amount_details.revenue | object (v1GetFinanceBalanceV1ResponseRevenueMoney) |  |  |
 | cashflows.sales.fee.currency_code | string |  | Валюта. |
 | cashflows.sales.fee.value | number (double) |  | Сумма. |

@@ -41,7 +41,7 @@ deprecated: false
 | supply_check_lists[].cargoes_presents_rule.satisfied | boolean |  | `true`, если грузоместа указаны. |
 | supply_check_lists[].edit_deadline_expire_rule.is_applicable | boolean |  | `true`, если правило применимо к текущей поставке. |
 | supply_check_lists[].edit_deadline_expire_rule.is_required | boolean |  | `true`, если правило обязательно для текущей поставки. |
-| supply_check_lists[].edit_deadline_expire_rule.satisfied | boolean |  | `true`, если крайний срок для редактирования не наступил. |
+| supply_check_lists[].edit_deadline_expire_rule.satisfied | boolean |  | `true`, если крайний срок для редактирования уже наступил. |
 | supply_check_lists[].expire_dates_presented_rule.count_sku_with_expiration | integer (int32) |  | Количество SKU с корректным сроком годности. |
 | supply_check_lists[].expire_dates_presented_rule.count_sku_with_expiration_filled | integer (int32) |  | Количество SKU, для которых обязателен срок годности. |
 | supply_check_lists[].expire_dates_presented_rule.is_applicable | boolean |  | `true`, если правило применимо к текущей поставке. |

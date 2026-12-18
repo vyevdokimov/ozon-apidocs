@@ -484,8 +484,6 @@
 | POST | `/v1/product/marking/gtin/delete` | [ProductMarketingGtinDelete](endpoints/seller-productmarking/ProductMarketingGtinDelete.md) |
 | POST | `/v1/product/marking/info/list` | [ProductMarketingInfoList](endpoints/seller-productmarking/ProductMarketingInfoList.md) |
 | POST | `/v1/product/mismatches/list` | [ProductMismatchesList](endpoints/seller-betamethod/ProductMismatchesList.md) |
-| POST | `/v1/product/stairway-discount/by-quantity/get` | [ProductAPI_GetProductStairwayDiscountByQuantity](endpoints/seller-betamethod/ProductAPI_GetProductStairwayDiscountByQuantity.md) |
-| POST | `/v1/product/stairway-discount/by-quantity/set` | [ProductAPI_SetProductStairwayDiscountByQuantity](endpoints/seller-betamethod/ProductAPI_SetProductStairwayDiscountByQuantity.md) |
 | POST | `/v1/product/visibility/info` | [ProductVisibilityInfo](endpoints/seller-betamethod/ProductVisibilityInfo.md) |
 | POST | `/v1/product/visibility/set` | [ProductVisibilitySet](endpoints/seller-betamethod/ProductVisibilitySet.md) |
 | POST | `/v1/removal/from-stock/list` | [GetSupplierReturnsSummaryReport](endpoints/seller-betamethod/GetSupplierReturnsSummaryReport.md) |

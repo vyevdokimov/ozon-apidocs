@@ -3510,28 +3510,6 @@
  },
  {
   "deprecated": false,
-  "file": "endpoints/seller-betamethod/ProductAPI_SetProductStairwayDiscountByQuantity.md",
-  "method": "POST",
-  "operation_id": "ProductAPI_SetProductStairwayDiscountByQuantity",
-  "path": "/v1/product/stairway-discount/by-quantity/set",
-  "spec": "seller",
-  "tags": [
-   "BetaMethod"
-  ]
- },
- {
-  "deprecated": false,
-  "file": "endpoints/seller-betamethod/ProductAPI_GetProductStairwayDiscountByQuantity.md",
-  "method": "POST",
-  "operation_id": "ProductAPI_GetProductStairwayDiscountByQuantity",
-  "path": "/v1/product/stairway-discount/by-quantity/get",
-  "spec": "seller",
-  "tags": [
-   "BetaMethod"
-  ]
- },
- {
-  "deprecated": false,
   "file": "endpoints/seller-betamethod/GetDiscountTaskListV2.md",
   "method": "POST",
   "operation_id": "GetDiscountTaskListV2",

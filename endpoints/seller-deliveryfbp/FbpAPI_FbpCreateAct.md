@@ -28,6 +28,7 @@ deprecated: false
 | Поле | Тип | Обяз. | Описание |
 |---|---|---|---|
 | supply_id | string | да | Идентификатор поставки. |
+| language | object (fbp.v1.FbpCreateActRequest.Language.Enum) |  |  |
 
 ## Ответы
 

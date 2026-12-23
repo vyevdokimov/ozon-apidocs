@@ -28,6 +28,7 @@ deprecated: false
 | Поле | Тип | Обяз. | Описание |
 |---|---|---|---|
 | file_uuid | string | да | Идентификатор акта приёмки. |
+| language | object (fbp.v1.FbpCheckActStateRequest.Language.Enum) |  |  |
 
 ## Ответы
 

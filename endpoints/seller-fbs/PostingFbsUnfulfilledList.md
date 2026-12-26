@@ -153,8 +153,15 @@ deprecated: false
 | postings[].tariffication.next_tariff_rate | number (double) |  | Процент, по которому будет тарифицироваться отправление через время из параметра `next_tariff_starts_at`. |
 | postings[].tariffication.next_tariff_starts_at | string (date-time) |  | Дата и время, когда начнёт применяться новый тариф. |
 | postings[].tariffication.next_tariff_type | string |  | Тип тарификации через время из параметра `next_tariff_starts_at` — скидка или надбавка. |
+| postings[].tariffication_fact.defect_types | array<string> |  | Типы дефектов отправления, за которые начислили штраф. |
+| postings[].tariffication_fact.extra_discount_rate | number (double), nullable |  | Дополнительная скидка за раннюю отгрузку в процентах. Если `null`, дополнительной скидки нет. |
+| postings[].tariffication_fact.min_comission | object (money.Money.Min_comission) |  |  |
+| postings[].tariffication_fact.tariff_rate | number (double) |  | Процент тарификации. |
+| postings[].tariffication_fact.tariff_type | string |  | Тип тарификации. |
 | postings[].tariffication_steps | array<posting.v4.PostingFbsUnfulfilledListResponse.Postings.TarifficationStep> |  | Этапы тарификации. |
 | postings[].tariffication_steps | array<posting.v4.PostingFbsUnfulfilledListResponse.Postings.TarifficationStep> |  | Этапы тарификации. |
+| postings[].tariffication_tariffs.base_tariff | object (posting.v3.FbsPostingDetail.TarifficationTariffs.TarifficationBaseTariff) |  |  |
+| postings[].tariffication_tariffs.extra_discount | object (posting.v3.FbsPostingDetail.TarifficationTariffs.TarifficationExtraDiscount) |  |  |
 | postings[].tpl_integration_type | string |  | Тип интеграции со службой доставки: - `ozon` — доставка службой Ozon; - `3pl_tracking` — доставка интегрированной службой; - `non_integrated` — доставка сторонней службой; - `aggregator` — доставка через партнёрскую доставку Ozon; - `hybryd` — схема доставки Почты России. |
 | postings[].tracking_number | string |  | Трек-номер отправления. |
 | postings[].volume_weight | number (double) |  | Объёмный вес товара. |

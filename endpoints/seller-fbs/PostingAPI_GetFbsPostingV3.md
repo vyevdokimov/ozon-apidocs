@@ -179,12 +179,24 @@ deprecated: false
 | result.tariffication.next_tariff_charge | string |  | Сумма скидки или надбавки на следующем шаге тарификации. |
 | result.tariffication.next_tariff_starts_at | string (date-time) |  | Дата и время, когда начнёт применяться новый тариф. Формат: `YYYY-MM-DDThh:mm:ss.mcsZ`. Пример: `2023-11-13T08:05:57.657Z`. |
 | result.tariffication.next_tariff_charge_currency_code | string |  | Валюта нового тарифа. |
+| result.tariffication_fact.defect_types | array<string> |  | Типы дефектов отправления, за которые начислили штраф. |
+| result.tariffication_fact.extra_discount_rate | number (double), nullable |  | Дополнительная скидка за раннюю отгрузку в процентах. Если `null`, дополнительной скидки нет. |
+| result.tariffication_fact.min_comission.amount | string |  | Сумма. |
+| result.tariffication_fact.min_comission.currency | string |  | Валюта. |
+| result.tariffication_fact.tariff_rate | number (double) |  | Процент тарификации. |
+| result.tariffication_fact.tariff_type | string |  | Тип тарификации. |
 | result.tariffication_steps | array<posting.v4.PostingFbsListResponse.Postings.TarifficationStep> |  | Этапы тарификации. |
 | result.tariffication_steps[].min_charge | object (money.Money.Current_tariff_min_charge) |  |  |
 | result.tariffication_steps[].tariff_charge | object (money.Money.Current_tariff_charge) |  |  |
 | result.tariffication_steps[].tariff_deadline_at | string (date-time) |  | Дата и время окончания этапа тарификации. После этой даты автоматически начинается следующий этап. |
 | result.tariffication_steps[].tariff_rate | number (double) |  | Процент скидки или надбавки. |
 | result.tariffication_steps[].tariff_type | string |  | Тип тарификации. |
+| result.tariffication_tariffs.base_tariff.amount | object (money.Money.Amount) |  |  |
+| result.tariffication_tariffs.base_tariff.tariff_rate | number (double) |  | Процент тарификации. |
+| result.tariffication_tariffs.base_tariff.tariff_type | string |  | Тип тарификации: - `sla_discount` — скидка; - `sla_no_discount` — нет скидки; - `sla_comission` — комиссия. |
+| result.tariffication_tariffs.extra_discount.amount | object (money.Money.ExtraDiscount.Amount) |  |  |
+| result.tariffication_tariffs.extra_discount.deadline_at | string (date-time) |  | Дата и время, до которых действует дополнительная скидка. |
+| result.tariffication_tariffs.extra_discount.tariff_rate | number (double) |  | Дополнительная скидка в процентах. |
 
 ### 400 — Неверный параметр
 
